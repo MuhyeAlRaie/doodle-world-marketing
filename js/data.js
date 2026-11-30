@@ -30,6 +30,7 @@ window.DW_STRINGS = {
       gallery: "Gallery",
       faq: "FAQ",
       cta: "Request a Demo",
+      launchDemo: "Launch Demo",
       langLabel: "العربية"
     },
 
@@ -37,6 +38,7 @@ window.DW_STRINGS = {
       badge: "A premium attraction for family-friendly venues",
       title: "Turn Every Child's Drawing Into a Living Adventure.",
       subtitle: "A child draws on paper — and seconds later, that drawing comes alive and plays inside a magical interactive world on your venue's screen. No extra steps for your guests, just pure wonder.",
+      ctaLaunch: "Launch Demo",
       ctaPrimary: "Request a Demo",
       ctaSecondary: "Explore the Worlds",
       caption: "From crayon sketch to living character — in seconds."
@@ -293,6 +295,7 @@ window.DW_STRINGS = {
       gallery: "المعرض",
       faq: "الأسئلة الشائعة",
       cta: "اطلبوا عرضًا تجريبيًا",
+      launchDemo: "شغّلوا العرض التجريبي",
       langLabel: "English"
     },
 
@@ -300,6 +303,7 @@ window.DW_STRINGS = {
       badge: "وسيلة جذب مميزة للأماكن الصديقة للعائلات",
       title: "حوّل رسومات الأطفال إلى مغامرات تفاعلية تنبض بالحياة.",
       subtitle: "يرسم الطفل على ورقة — وبعد ثوانٍ تنبض رسومته بالحياة وتلعب داخل عالم تفاعلي ساحر على شاشة مكانكم. لا خطوات إضافية على ضيوفكم، فقط دهشة وسحر.",
+      ctaLaunch: "شغّلوا العرض التجريبي",
       ctaPrimary: "اطلبوا عرضًا تجريبيًا",
       ctaSecondary: "استكشفوا العوالم",
       caption: "من رسمة الألوان إلى شخصية حية — خلال ثوانٍ."
