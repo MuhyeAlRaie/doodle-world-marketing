@@ -10,21 +10,21 @@
    Placeholder prices — replace with your final prices.
    Numbers only (no commas). The currency symbol is shown before the amount. */
 window.DW_PRICING = {
-  currency: "$",              // e.g. "$", "JD ", "AED ", "SAR "
-  currencyNote: { en: "Prices in US dollars, excluding taxes.", ar: "الأسعار بالدولار الأمريكي ولا تشمل الضرائب." },
+  currency: { en: "JD ", ar: "د.أ " },   // per language; a plain string like "$" also works
+  currencyNote: { en: "Prices in Jordanian dinars (JOD), excluding taxes.", ar: "الأسعار بالدينار الأردني ولا تشمل الضرائب." },
 
   // Plan 1 — Ready-made worlds & stories (subscription)
-  ready: { day: 49, month: 149, year: 1490 },
+  ready: { day: 35, month: 105, year: 1050 },
 
   // Plan 2 — Your own world & story
   custom: {
-    setup: 1500,              // one-time: building the world + story, includes the first month
-    month: 199,               // then per month…
-    year: 1990                // …or per year
+    setup: 1050,              // one-time: building the world + story, includes the first month
+    month: 140,               // then per month…
+    year: 1400                // …or per year
   },
 
   // Plan 3 — Your creative team (starting price per month)
-  team: { from: 2500, worlds: 2, stories: 4 }
+  team: { from: 1750, worlds: 2, stories: 4 }
 };
 
 window.DW_STRINGS = {

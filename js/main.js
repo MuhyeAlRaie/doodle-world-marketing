@@ -98,7 +98,9 @@
   function money(n) {
     if (typeof n !== 'number' || !isFinite(n)) return '—';
     var s = n % 1 === 0 ? n.toLocaleString('en-US') : n.toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
-    return (PRICING.currency || '$') + s;
+    var cur = PRICING.currency || '$';
+    if (typeof cur === 'object') cur = cur[state.lang] || cur.en || '';
+    return cur + s;
   }
 
   function renderPricing() {
