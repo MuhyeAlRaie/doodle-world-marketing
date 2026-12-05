@@ -19,6 +19,28 @@ marketing/
     └── gallery/ gallery-1.jpg … gallery-6.jpg
 ```
 
+## 0. Prices (edit before publishing)
+
+All prices live in **one place**: `window.DW_PRICING` at the top of `js/data.js`
+(numbers only — the currency symbol is set once in `currency`). The values shipped are
+**placeholders**:
+
+| Plan | Field | Placeholder |
+|---|---|---|
+| Ready Worlds | `ready.day` / `ready.month` / `ready.year` | 49 / 149 / 1490 |
+| Your Own World & Story | `custom.setup` (one-time, includes the first month) / `custom.month` / `custom.year` | 1500 / 199 / 1990 |
+| Your Creative Team | `team.from` (per month) / `team.worlds` / `team.stories` (per month) | 2500 / 2 / 4 |
+
+The plan names, features and notes (both languages) are under `pricing` in `js/data.js`.
+`currencyNote` is the line under the plans.
+
+## 0b. Design & fonts
+
+Hand-drawn "sketchbook" design (v2): colorful sections with cloud edges, ink outlines, paper texture.
+Fonts are bundled in `assets/fonts/` (all SIL Open Font License, no external requests):
+Caveat Brush + Gochi Hand + Baloo 2 (English), Marhey + Baloo Bhaijaan 2 (Arabic).
+Section colors are set by id at the top of `css/styles.css` (`#how { --sec: … }`).
+
 ## 1. Editing contact details
 
 Open `config/contact.config.json` and replace the placeholders:

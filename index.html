@@ -3,10 +3,12 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Doodle World — by Vortigate</title>
-  <meta name="description" content="Turn every child's drawing into a living adventure — a magical attraction for cafés, restaurants, museums, hotels and more.">
+  <title>Doodle World — Children's drawings star in their own stories</title>
+  <meta name="description" content="Children's drawings come alive in magical 3D worlds and star in a narrated story — made for nurseries, schools and play venues.">
   <meta name="theme-color" content="#5B5FE9">
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Crect width='48' height='48' rx='12' fill='%235B5FE9'/%3E%3Ccircle cx='17' cy='18' r='3' fill='%23FFC93C'/%3E%3Ccircle cx='31' cy='18' r='3' fill='%23FFFDF7'/%3E%3Cpath d='M14 29c3.5-5 6.5-5 10 0s6.5 5 10 0' fill='none' stroke='%23FFFDF7' stroke-width='3.2' stroke-linecap='round'/%3E%3C/svg%3E">
+  <link rel="preload" href="assets/fonts/caveat-brush-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/baloo-2-latin-500-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
@@ -50,6 +52,21 @@
     <symbol id="i-link" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></symbol>
     <symbol id="i-clock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></symbol>
     <symbol id="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></symbol>
+    <symbol id="i-mic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="2" width="6" height="12" rx="3"/><path d="M19 10v1a7 7 0 0 1-14 0v-1"/><line x1="12" y1="18" x2="12" y2="22"/></symbol>
+    <symbol id="i-school" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10 12 5 2 10l10 5 10-5Z"/><path d="M6 12v5c3 2 9 2 12 0v-5"/></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></symbol>
+    <symbol id="i-cake" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-8a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8"/><path d="M4 16s.5-1 2-1 2.5 2 4 2 2.5-2 4-2 2.5 2 4 2 2-1 2-1"/><path d="M2 21h20"/><path d="M7 8v3"/><path d="M12 8v3"/><path d="M17 8v3"/><path d="M7 4h.01"/><path d="M12 4h.01"/><path d="M17 4h.01"/></symbol>
+    <symbol id="i-tree" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2 6 10h3l-4 6h5v6h4v-6h5l-4-6h3z"/></symbol>
+    <symbol id="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></symbol>
+    <symbol id="i-flag" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 15s1-1 4-1 5 2 8 2 4-1 4-1V3s-1 1-4 1-5-2-8-2-4 1-4 1z"/><line x1="4" y1="22" x2="4" y2="15"/></symbol>
+    <symbol id="i-balloon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 16c-3.3 0-6-3-6-7a6 6 0 0 1 12 0c0 4-2.7 7-6 7z"/><path d="m11 16 1 2 1-2"/><path d="M12 18c0 2-2 2-2 4"/></symbol>
+    <symbol id="d-plane" viewBox="0 0 64 40" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 18 60 4 34 36 28 24z"/><path d="M28 24 60 4"/><path d="M2 30c6 2 10 0 14-4" stroke-dasharray="3 4"/></symbol>
+    <symbol id="d-cloud" viewBox="0 0 120 60" stroke="currentColor" stroke-width="3" stroke-linejoin="round"><path fill="#fff" d="M18 50c-10 0-14-12-5-17-2-10 10-17 18-11 4-12 22-14 28-3 8-6 20 0 19 10 11-1 16 12 8 18-2 2-4 3-8 3z"/></symbol>
+    <symbol id="d-swirl" viewBox="0 0 60 30" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><path d="M3 22c8-16 18-16 16-4s-12 8-6-2 18-12 22 0 8 10 22-6"/></symbol>
+    <symbol id="d-heart" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M12 21s-8-5.3-8-11a4.5 4.5 0 0 1 8-2.8A4.5 4.5 0 0 1 20 10c0 5.7-8 11-8 11z"/></symbol>
+    <symbol id="d-cloudrow" viewBox="0 0 1440 120" preserveAspectRatio="none"><path d="M0 120 L0 78 C 7 22 83 22 90 78 C 96 14 154 14 160 78 C 170 32 280 32 290 78 C 296 40 354 40 360 78 C 366 14 424 14 430 78 C 437 22 508 22 515 78 C 521 32 579 32 585 78 C 592 28 663 28 670 78 C 679 22 771 22 780 78 C 787 40 863 40 870 78 C 879 32 971 32 980 78 C 986 22 1044 22 1050 78 C 1059 32 1151 32 1160 78 C 1167 22 1243 22 1250 78 C 1259 22 1351 22 1360 78 C 1366 28 1424 28 1430 78 C 1439 14 1431 14 1440 78 L1440 120 Z" fill="#fff"/><rect x="0" y="80" width="1440" height="40" fill="#FFE58F"/><path d="M0 78 C 7 22 83 22 90 78 C 96 14 154 14 160 78 C 170 32 280 32 290 78 C 296 40 354 40 360 78 C 366 14 424 14 430 78 C 437 22 508 22 515 78 C 521 32 579 32 585 78 C 592 28 663 28 670 78 C 679 22 771 22 780 78 C 787 40 863 40 870 78 C 879 32 971 32 980 78 C 986 22 1044 22 1050 78 C 1059 32 1151 32 1160 78 C 1167 22 1243 22 1250 78 C 1259 22 1351 22 1360 78 C 1366 28 1424 28 1430 78 C 1439 14 1431 14 1440 78" fill="none" stroke="#2B2B3A" stroke-width="3" stroke-linejoin="round" vector-effect="non-scaling-stroke"/></symbol>
+    <symbol id="d-star" viewBox="0 0 24 24" stroke="#2B2B3A" stroke-width="1.6" stroke-linejoin="round"><polygon fill="currentColor" points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></symbol>
     <symbol id="i-wave" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12c2.5-6 5-6 7.5 0s5 6 7.5 0"/></symbol>
   </svg>
 
@@ -69,10 +86,10 @@
       </a>
       <nav class="site-nav" id="site-nav" data-i18n-attr="aria-label:a11y.nav">
         <a class="nav-link" href="#how" data-i18n="nav.how"></a>
-        <a class="nav-link" href="#benefits" data-i18n="nav.benefits"></a>
-        <a class="nav-link" href="#sectors" data-i18n="nav.sectors"></a>
-        <a class="nav-link" href="#worlds" data-i18n="nav.worlds"></a>
-        <a class="nav-link" href="#gallery" data-i18n="nav.gallery"></a>
+        <a class="nav-link" href="#story" data-i18n="nav.story"></a>
+        <a class="nav-link" href="#audiences" data-i18n="nav.audiences"></a>
+        <a class="nav-link" href="#occasions" data-i18n="nav.occasions"></a>
+        <a class="nav-link" href="#pricing" data-i18n="nav.pricing"></a>
         <a class="nav-link" href="#faq" data-i18n="nav.faq"></a>
         <a class="btn btn-ghost btn-nav" href="https://dw-app.vortigate.com/?client=demo" target="_blank" rel="noopener" data-i18n="nav.launchDemo"></a>
         <a class="btn btn-primary btn-nav" href="#contact" data-i18n="nav.cta"></a>
@@ -92,41 +109,73 @@
   <main id="main">
     <!-- 1. Hero -->
     <section class="hero" id="hero" aria-labelledby="hero-title">
-      <div class="hero-bg" aria-hidden="true">
-        <span class="blob blob-a"></span><span class="blob blob-b"></span><span class="blob blob-c"></span>
-      </div>
-      <svg class="doodle doodle-sun" aria-hidden="true" focusable="false"><use href="#i-sun"/></svg>
-      <svg class="doodle doodle-wave" aria-hidden="true" focusable="false"><use href="#i-wave"/></svg>
-      <svg class="doodle doodle-spark" aria-hidden="true" focusable="false"><use href="#i-spark"/></svg>
+      <svg class="doodle d1" aria-hidden="true"><use href="#d-cloud"/></svg>
+      <svg class="doodle d2" aria-hidden="true"><use href="#d-cloud"/></svg>
+      <svg class="doodle d3" aria-hidden="true"><use href="#d-plane"/></svg>
+      <svg class="doodle d4" aria-hidden="true"><use href="#d-star"/></svg>
+      <svg class="doodle d5" aria-hidden="true"><use href="#d-heart"/></svg>
+      <svg class="doodle d6" aria-hidden="true"><use href="#d-swirl"/></svg>
+      <svg class="doodle d7" aria-hidden="true"><use href="#d-star"/></svg>
+      <svg class="doodle d8" aria-hidden="true"><use href="#i-balloon"/></svg>
       <div class="container hero-inner">
+        <div class="hero-art reveal" aria-hidden="true">
+          <svg viewBox="0 0 560 360" class="hero-scene">
+            <g stroke="#2B2B3A" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+              <g transform="rotate(-32 280 170)">
+                <rect x="266" y="20" width="28" height="200" fill="#FF6B6B"/>
+                <path d="M275 20v200M285 20v200" stroke-width="2"/>
+                <rect x="266" y="220" width="28" height="18" fill="#C9CED6"/>
+                <rect x="266" y="238" width="28" height="22" rx="6" fill="#FF9ECB"/>
+                <path d="M266 20 280 -18 294 20Z" fill="#F7D9A8"/>
+                <path d="M275 -4 280 -18 285 -4Z" fill="#2B2B3A"/>
+              </g>
+              <g transform="rotate(32 280 170)">
+                <rect x="266" y="20" width="28" height="200" fill="#FFC93C"/>
+                <path d="M275 20v200M285 20v200" stroke-width="2"/>
+                <rect x="266" y="220" width="28" height="18" fill="#C9CED6"/>
+                <rect x="266" y="238" width="28" height="22" rx="6" fill="#FF9ECB"/>
+                <path d="M266 20 280 -18 294 20Z" fill="#F7D9A8"/>
+                <path d="M275 -4 280 -18 285 -4Z" fill="#2B2B3A"/>
+              </g>
+              <circle cx="280" cy="160" r="104" fill="#8FD3F4"/>
+              <path d="M205 112c18-26 52-32 70-18 10 8-2 20 8 28s24-2 30 12-14 24-30 20-22 8-38 4-22-14-30-22-18-8-10-24z" fill="#7ED3A8"/>
+              <path d="M300 196c14-10 34-8 44 2s20 4 22 14-12 26-30 28-34-8-40-20 0-20 4-24z" fill="#7ED3A8"/>
+              <path d="M328 86c10-6 24-4 30 4s-2 16-12 16-24-12-18-20z" fill="#7ED3A8"/>
+              <path d="M212 196c6 8 16 10 20 20M226 132l8 4M246 210l10 2M352 140l10-4" stroke-width="2.4" fill="none"/>
+              <path d="M208 98a90 90 0 0 1 60-36" stroke="#fff" stroke-width="5" fill="none"/>
+              <path d="M140 268 90 276 110 296 86 320 146 312Z" fill="#E9DFC6"/>
+              <path d="M420 268 470 276 450 296 474 320 414 312Z" fill="#E9DFC6"/>
+              <path d="M136 252Q280 292 424 252L424 302Q280 342 136 302Z" fill="#FFFDF5"/>
+            </g>
+            <path id="ribbonPath" d="M150 290Q280 326 410 290" fill="none"/>
+            <text class="ribbon-text" text-anchor="middle"><textPath href="#ribbonPath" startOffset="50%" data-i18n="hero.ribbon"></textPath></text>
+            <g stroke="#2B2B3A" stroke-width="3.5">
+              <ellipse cx="96" cy="322" rx="34" ry="38" fill="#FF9ECB"/>
+              <ellipse cx="470" cy="318" rx="38" ry="42" fill="#2EC4B6"/>
+              <circle cx="84" cy="312" r="7" fill="#fff"/><circle cx="106" cy="312" r="7" fill="#fff"/>
+              <circle cx="458" cy="306" r="8" fill="#fff"/><circle cx="482" cy="306" r="8" fill="#fff"/>
+            </g>
+            <g fill="#2B2B3A"><circle cx="86" cy="313" r="3"/><circle cx="108" cy="313" r="3"/><circle cx="460" cy="307" r="3.5"/><circle cx="484" cy="307" r="3.5"/></g>
+            <path d="M88 330q8 7 16 0M462 324q9 8 18 0" stroke="#2B2B3A" stroke-width="3" fill="none" stroke-linecap="round"/>
+            <g fill="#FFC93C" stroke="#2B2B3A" stroke-width="3" stroke-linejoin="round">
+              <path d="M60 80l6 14 15 2-11 10 3 15-13-8-13 8 3-15-11-10 15-2z"/>
+              <path d="M500 60l5 11 12 2-9 8 2 12-10-6-10 6 2-12-9-8 12-2z"/>
+              <path d="M520 190l4 8 9 1-7 6 2 9-8-5-8 5 2-9-7-6 9-1z"/>
+            </g>
+          </svg>
+        </div>
         <div class="hero-copy">
           <span class="badge" data-i18n="hero.badge"></span>
           <h1 id="hero-title" data-i18n="hero.title"></h1>
           <p class="lead" data-i18n="hero.subtitle"></p>
           <div class="hero-cta">
             <a class="btn btn-primary btn-lg" href="https://dw-app.vortigate.com/?client=demo" target="_blank" rel="noopener" data-i18n="hero.ctaLaunch"></a>
-            <a class="btn btn-ghost btn-lg" href="#contact" data-i18n="hero.ctaPrimary"></a>
-            <a class="btn btn-ghost btn-lg" href="#worlds" data-i18n="hero.ctaSecondary"></a>
+            <a class="btn btn-ghost btn-lg" href="#pricing" data-i18n="hero.ctaPrimary"></a>
+            <a class="btn btn-ghost btn-lg" href="#contact" data-i18n="hero.ctaSecondary"></a>
           </div>
-        </div>
-        <div class="hero-visual reveal">
-          <div class="hero-frame">
-            <svg class="hero-scene" viewBox="0 0 480 360" aria-hidden="true" focusable="false" preserveAspectRatio="xMidYMid slice">
-              <g fill="none" stroke-linecap="round" opacity="0.55">
-                <circle cx="392" cy="76" r="34" stroke="#FFC93C" stroke-width="9"/>
-                <path d="M392 24v-10M392 138v10M340 76h-10M454 76h-10M356 40l-8-8M436 120l8 8M428 40l8-8M356 120l-8 8" stroke="#FFC93C" stroke-width="7"/>
-                <path d="M0 292c90-70 170-52 250 6s160 44 230-14" stroke="#2EC4B6" stroke-width="9"/>
-                <path d="M0 330c110-56 200-34 290 8s130 24 190-10" stroke="#FFFDF7" stroke-width="7"/>
-                <path d="M60 130l4 12 12 4-12 4-4 12-4-12-12-4 12-4z" stroke="#FF6B6B" stroke-width="5"/>
-                <path d="M130 210c14-26 28-26 42 0s28 26 42 0" stroke="#FFFDF7" stroke-width="6"/>
-                <circle cx="330" cy="170" r="8" stroke="#FFC93C" stroke-width="6"/>
-              </g>
-            </svg>
-            <img src="assets/hero.png" alt="" onerror="this.remove()">
-          </div>
-          <p class="hero-caption" data-i18n="hero.caption"></p>
         </div>
       </div>
+      <svg class="clouds-band" aria-hidden="true" preserveAspectRatio="none"><use href="#d-cloudrow"/></svg>
     </section>
 
     <!-- 2. How It Works -->
@@ -155,56 +204,95 @@
           </li>
           <li class="step reveal">
             <span class="step-num" aria-hidden="true">4</span>
-            <span class="icon-chip chip-teal"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-globe"/></svg></span>
+            <span class="icon-chip chip-teal"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-bookopen"/></svg></span>
             <h3 data-i18n="how.steps.3.title"></h3><p data-i18n="how.steps.3.text"></p>
           </li>
         </ol>
       </div>
     </section>
 
-    <!-- 3. Benefits -->
-    <section class="section" id="benefits" aria-labelledby="benefits-title">
+    <!-- 3. Story Mode -->
+    <section class="section" id="story" aria-labelledby="story-title">
+      <div class="container story-inner">
+        <div class="story-copy">
+          <header class="section-head section-head--start reveal">
+            <p class="eyebrow" data-i18n="story.eyebrow"></p>
+            <h2 id="story-title" data-i18n="story.title"></h2>
+            <p class="section-sub" data-i18n="story.subtitle"></p>
+          </header>
+          <ul class="story-points">
+            <li class="story-point reveal">
+              <span class="icon-chip chip-violet"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-users"/></svg></span>
+              <div><h3 data-i18n="story.points.0.title"></h3><p data-i18n="story.points.0.text"></p></div>
+            </li>
+            <li class="story-point reveal">
+              <span class="icon-chip chip-coral"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-mic"/></svg></span>
+              <div><h3 data-i18n="story.points.1.title"></h3><p data-i18n="story.points.1.text"></p></div>
+            </li>
+            <li class="story-point reveal">
+              <span class="icon-chip chip-sunny"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-globe"/></svg></span>
+              <div><h3 data-i18n="story.points.2.title"></h3><p data-i18n="story.points.2.text"></p></div>
+            </li>
+            <li class="story-point reveal">
+              <span class="icon-chip chip-teal"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-heart"/></svg></span>
+              <div><h3 data-i18n="story.points.3.title"></h3><p data-i18n="story.points.3.text"></p></div>
+            </li>
+          </ul>
+          <p class="story-note reveal"><svg class="icon icon-sm" aria-hidden="true" focusable="false"><use href="#i-clock"/></svg><span data-i18n="story.note"></span></p>
+        </div>
+        <div class="story-visual reveal" aria-hidden="true">
+          <div class="story-screen">
+            <img src="assets/story.jpg" alt="" loading="lazy" onerror="this.remove()">
+            <div class="story-sky"><span></span><span></span><span></span><span></span><span></span><span></span></div>
+            <div class="story-star"><svg viewBox="0 0 24 24"><use href="#d-star"/></svg></div>
+            <div class="story-hills"></div>
+            <div class="story-kids">
+              <span class="kid kid-1"></span><span class="kid kid-2"></span><span class="kid kid-3"></span><span class="kid kid-4"></span><span class="kid kid-5"></span>
+            </div>
+            <div class="story-role-card">
+              <span class="kid kid-1 kid-thumb"></span>
+              <span><small data-i18n="story.mock.role"></small><strong data-i18n="story.mock.name"></strong></span>
+            </div>
+            <div class="story-subbar" data-i18n="story.mock.subtitle"></div>
+          </div>
+          <p class="story-credits"><svg class="icon icon-sm"><use href="#i-star"/></svg><span data-i18n="story.mock.credits"></span></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Who it's for -->
+    <section class="section" id="audiences" aria-labelledby="audiences-title">
       <div class="container">
         <header class="section-head reveal">
-          <p class="eyebrow" data-i18n="benefits.eyebrow"></p>
-          <h2 id="benefits-title" data-i18n="benefits.title"></h2>
-          <p class="section-sub" data-i18n="benefits.subtitle"></p>
+          <p class="eyebrow" data-i18n="audiences.eyebrow"></p>
+          <h2 id="audiences-title" data-i18n="audiences.title"></h2>
+          <p class="section-sub" data-i18n="audiences.subtitle"></p>
         </header>
-        <div class="cards-grid">
-          <article class="card reveal">
-            <span class="icon-chip chip-violet"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-star"/></svg></span>
-            <h3 data-i18n="benefits.items.0.title"></h3><p data-i18n="benefits.items.0.text"></p>
+        <div class="audience-grid">
+          <article class="audience-card audience-card--0 reveal">
+            <span class="icon-chip chip-violet"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-heart"/></svg></span>
+            <h3 data-i18n="audiences.items.0.title"></h3>
+            <p data-i18n="audiences.items.0.text"></p>
+            <ul class="check-list" data-list="audiences.items.0.bullets"></ul>
           </article>
-          <article class="card reveal">
-            <span class="icon-chip chip-coral"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-bulb"/></svg></span>
-            <h3 data-i18n="benefits.items.1.title"></h3><p data-i18n="benefits.items.1.text"></p>
+          <article class="audience-card audience-card--1 reveal">
+            <span class="icon-chip chip-coral"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-school"/></svg></span>
+            <h3 data-i18n="audiences.items.1.title"></h3>
+            <p data-i18n="audiences.items.1.text"></p>
+            <ul class="check-list" data-list="audiences.items.1.bullets"></ul>
           </article>
-          <article class="card reveal">
-            <span class="icon-chip chip-sunny"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-heart"/></svg></span>
-            <h3 data-i18n="benefits.items.2.title"></h3><p data-i18n="benefits.items.2.text"></p>
-          </article>
-          <article class="card reveal">
-            <span class="icon-chip chip-teal"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-award"/></svg></span>
-            <h3 data-i18n="benefits.items.3.title"></h3><p data-i18n="benefits.items.3.text"></p>
-          </article>
-          <article class="card reveal">
-            <span class="icon-chip chip-violet"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-users"/></svg></span>
-            <h3 data-i18n="benefits.items.4.title"></h3><p data-i18n="benefits.items.4.text"></p>
-          </article>
-          <article class="card reveal">
-            <span class="icon-chip chip-coral"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-usercheck"/></svg></span>
-            <h3 data-i18n="benefits.items.5.title"></h3><p data-i18n="benefits.items.5.text"></p>
-          </article>
-          <article class="card reveal">
-            <span class="icon-chip chip-sunny"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-bookopen"/></svg></span>
-            <h3 data-i18n="benefits.items.6.title"></h3><p data-i18n="benefits.items.6.text"></p>
+          <article class="audience-card audience-card--2 reveal">
+            <span class="icon-chip chip-sunny"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-star"/></svg></span>
+            <h3 data-i18n="audiences.items.2.title"></h3>
+            <p data-i18n="audiences.items.2.text"></p>
+            <ul class="check-list" data-list="audiences.items.2.bullets"></ul>
           </article>
         </div>
       </div>
     </section>
 
-    <!-- 4. Designed for Different Businesses -->
-    <section class="section section--white" id="sectors" aria-labelledby="sectors-title">
+    <!-- 4b. Other sectors -->
+    <section class="section" id="sectors" aria-labelledby="sectors-title">
       <div class="container">
         <header class="section-head reveal">
           <p class="eyebrow" data-i18n="sectors.eyebrow"></p>
@@ -221,31 +309,112 @@
             <h3 data-i18n="sectors.items.1.title"></h3><p data-i18n="sectors.items.1.text"></p>
           </article>
           <article class="card reveal">
-            <span class="icon-chip chip-sunny"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-landmark"/></svg></span>
+            <span class="icon-chip chip-sunny"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-bag"/></svg></span>
             <h3 data-i18n="sectors.items.2.title"></h3><p data-i18n="sectors.items.2.text"></p>
           </article>
           <article class="card reveal">
-            <span class="icon-chip chip-teal"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-book"/></svg></span>
+            <span class="icon-chip chip-teal"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-bed"/></svg></span>
             <h3 data-i18n="sectors.items.3.title"></h3><p data-i18n="sectors.items.3.text"></p>
           </article>
           <article class="card reveal">
-            <span class="icon-chip chip-violet"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-bed"/></svg></span>
+            <span class="icon-chip chip-violet"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-landmark"/></svg></span>
             <h3 data-i18n="sectors.items.4.title"></h3><p data-i18n="sectors.items.4.text"></p>
           </article>
           <article class="card reveal">
-            <span class="icon-chip chip-coral"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-calendar"/></svg></span>
+            <span class="icon-chip chip-coral"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-book"/></svg></span>
             <h3 data-i18n="sectors.items.5.title"></h3><p data-i18n="sectors.items.5.text"></p>
           </article>
           <article class="card reveal">
-            <span class="icon-chip chip-sunny"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-bag"/></svg></span>
+            <span class="icon-chip chip-sunny"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-calendar"/></svg></span>
             <h3 data-i18n="sectors.items.6.title"></h3><p data-i18n="sectors.items.6.text"></p>
           </article>
         </div>
       </div>
     </section>
 
-    <!-- 5. Explore the Worlds -->
-    <section class="section section--white" id="worlds" aria-labelledby="worlds-title">
+    <!-- 4c. Occasions & seasons -->
+    <section class="section" id="occasions" aria-labelledby="occasions-title">
+      <svg class="doodle o1" aria-hidden="true"><use href="#i-balloon"/></svg>
+      <svg class="doodle o2" aria-hidden="true"><use href="#d-star"/></svg>
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="eyebrow" data-i18n="occasions.eyebrow"></p>
+          <h2 id="occasions-title" data-i18n="occasions.title"></h2>
+          <p class="section-sub" data-i18n="occasions.subtitle"></p>
+        </header>
+        <div class="occasions-grid">
+          <article class="occasion-card reveal">
+            <span class="icon-chip chip-coral"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-cake"/></svg></span>
+            <h3 data-i18n="occasions.items.0.title"></h3><p data-i18n="occasions.items.0.text"></p>
+          </article>
+          <article class="occasion-card reveal">
+            <span class="icon-chip chip-teal"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-tree"/></svg></span>
+            <h3 data-i18n="occasions.items.1.title"></h3><p data-i18n="occasions.items.1.text"></p>
+          </article>
+          <article class="occasion-card reveal">
+            <span class="icon-chip chip-violet"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-moon"/></svg></span>
+            <h3 data-i18n="occasions.items.2.title"></h3><p data-i18n="occasions.items.2.text"></p>
+          </article>
+          <article class="occasion-card reveal">
+            <span class="icon-chip chip-sunny"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-flag"/></svg></span>
+            <h3 data-i18n="occasions.items.3.title"></h3><p data-i18n="occasions.items.3.text"></p>
+          </article>
+          <article class="occasion-card reveal">
+            <span class="icon-chip chip-coral"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-school"/></svg></span>
+            <h3 data-i18n="occasions.items.4.title"></h3><p data-i18n="occasions.items.4.text"></p>
+          </article>
+          <article class="occasion-card reveal">
+            <span class="icon-chip chip-teal"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-sun"/></svg></span>
+            <h3 data-i18n="occasions.items.5.title"></h3><p data-i18n="occasions.items.5.text"></p>
+          </article>
+        </div>
+        <p class="occasions-note reveal"><svg class="icon icon-sm" aria-hidden="true" focusable="false"><use href="#i-calendar"/></svg><span data-i18n="occasions.note"></span></p>
+      </div>
+    </section>
+
+    <!-- 5. Benefits -->
+    <section class="section" id="benefits" aria-labelledby="benefits-title">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="eyebrow" data-i18n="benefits.eyebrow"></p>
+          <h2 id="benefits-title" data-i18n="benefits.title"></h2>
+          <p class="section-sub" data-i18n="benefits.subtitle"></p>
+        </header>
+        <div class="cards-grid">
+          <article class="card reveal">
+            <span class="icon-chip chip-violet"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-brush"/></svg></span>
+            <h3 data-i18n="benefits.items.0.title"></h3><p data-i18n="benefits.items.0.text"></p>
+          </article>
+          <article class="card reveal">
+            <span class="icon-chip chip-coral"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-award"/></svg></span>
+            <h3 data-i18n="benefits.items.1.title"></h3><p data-i18n="benefits.items.1.text"></p>
+          </article>
+          <article class="card reveal">
+            <span class="icon-chip chip-sunny"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-chat"/></svg></span>
+            <h3 data-i18n="benefits.items.2.title"></h3><p data-i18n="benefits.items.2.text"></p>
+          </article>
+          <article class="card reveal">
+            <span class="icon-chip chip-teal"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-users"/></svg></span>
+            <h3 data-i18n="benefits.items.3.title"></h3><p data-i18n="benefits.items.3.text"></p>
+          </article>
+          <article class="card reveal">
+            <span class="icon-chip chip-violet"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-shield"/></svg></span>
+            <h3 data-i18n="benefits.items.4.title"></h3><p data-i18n="benefits.items.4.text"></p>
+          </article>
+          <article class="card reveal">
+            <span class="icon-chip chip-coral"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-sliders"/></svg></span>
+            <h3 data-i18n="benefits.items.5.title"></h3><p data-i18n="benefits.items.5.text"></p>
+          </article>
+          <article class="card reveal">
+            <span class="icon-chip chip-sunny"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-spark"/></svg></span>
+            <h3 data-i18n="benefits.items.6.title"></h3><p data-i18n="benefits.items.6.text"></p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Worlds -->
+    <section class="section" id="worlds" aria-labelledby="worlds-title">
       <div class="container">
         <header class="section-head reveal">
           <p class="eyebrow" data-i18n="worlds.eyebrow"></p>
@@ -255,94 +424,63 @@
         <div class="worlds-grid">
           <article class="world-card reveal">
             <div class="world-media world-media--garden"><img src="assets/worlds/magical-garden.webp" alt="" loading="lazy" onerror="this.remove()"></div>
-            <div class="world-body">
-              <h3 data-i18n="worlds.items.0.title"></h3><p data-i18n="worlds.items.0.text"></p>
-            </div>
+            <div class="world-body"><h3 data-i18n="worlds.items.0.title"></h3><p data-i18n="worlds.items.0.text"></p></div>
           </article>
           <article class="world-card reveal">
             <div class="world-media world-media--underwater"><img src="assets/worlds/underwater-adventure.webp" alt="" loading="lazy" onerror="this.remove()"></div>
-            <div class="world-body">
-              <h3 data-i18n="worlds.items.1.title"></h3><p data-i18n="worlds.items.1.text"></p>
-            </div>
+            <div class="world-body"><h3 data-i18n="worlds.items.1.title"></h3><p data-i18n="worlds.items.1.text"></p></div>
           </article>
           <article class="world-card reveal">
             <div class="world-media world-media--space"><img src="assets/worlds/outer-space.webp" alt="" loading="lazy" onerror="this.remove()"></div>
-            <div class="world-body">
-              <h3 data-i18n="worlds.items.2.title"></h3><p data-i18n="worlds.items.2.text"></p>
+            <div class="world-body"><h3 data-i18n="worlds.items.2.title"></h3><p data-i18n="worlds.items.2.text"></p></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. Pricing (prices: js/data.js → DW_PRICING) -->
+    <section class="section" id="pricing" aria-labelledby="pricing-title">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="eyebrow" data-i18n="pricing.eyebrow"></p>
+          <h2 id="pricing-title" data-i18n="pricing.title"></h2>
+          <p class="section-sub" data-i18n="pricing.subtitle"></p>
+        </header>
+        <div class="plans-grid">
+          <article class="plan-card plan-card--featured reveal" data-plan="ready">
+            <span class="plan-badge" data-i18n="pricing.plans.0.badge"></span>
+            <h3 class="plan-name" data-i18n="pricing.plans.0.name"></h3>
+            <p class="plan-desc" data-i18n="pricing.plans.0.desc"></p>
+            <div class="plan-toggle" role="group" data-periods="day,month,year"></div>
+            <p class="plan-price"><span class="plan-amount" data-amount></span><span class="plan-per" data-per></span></p>
+            <p class="plan-note" data-note></p>
+            <ul class="check-list" data-list="pricing.plans.0.features"></ul>
+            <a class="btn btn-primary plan-cta" href="#contact" data-i18n="pricing.plans.0.cta"></a>
+          </article>
+          <article class="plan-card reveal" data-plan="custom">
+            <span class="plan-badge plan-badge--alt" data-i18n="pricing.plans.1.badge"></span>
+            <h3 class="plan-name" data-i18n="pricing.plans.1.name"></h3>
+            <p class="plan-desc" data-i18n="pricing.plans.1.desc"></p>
+            <div class="plan-setup">
+              <p class="plan-price"><span class="plan-amount" data-setup></span><span class="plan-per" data-i18n="pricing.plans.1.setupLabel"></span></p>
+              <p class="plan-note" data-i18n="pricing.plans.1.setupNote"></p>
             </div>
+            <div class="plan-toggle" role="group" data-periods="month,year"></div>
+            <p class="plan-then"><span data-i18n="pricing.plans.1.thenLabel"></span> <strong data-amount></strong> <span data-per></span></p>
+            <ul class="check-list" data-list="pricing.plans.1.features"></ul>
+            <a class="btn btn-ghost plan-cta" href="#contact" data-i18n="pricing.plans.1.cta"></a>
+          </article>
+          <article class="plan-card plan-card--team reveal" data-plan="team">
+            <span class="plan-badge plan-badge--team" data-i18n="pricing.plans.2.badge"></span>
+            <h3 class="plan-name" data-i18n="pricing.plans.2.name"></h3>
+            <p class="plan-desc" data-i18n="pricing.plans.2.desc"></p>
+            <p class="plan-price"><span class="plan-from" data-i18n="pricing.plans.2.fromLabel"></span> <span class="plan-amount" data-amount></span><span class="plan-per" data-per></span></p>
+            <p class="plan-quota" data-quota></p>
+            <ul class="check-list" data-list="pricing.plans.2.features"></ul>
+            <a class="btn btn-light plan-cta" href="#contact" data-i18n="pricing.plans.2.cta"></a>
           </article>
         </div>
-      </div>
-    </section>
-
-    <!-- 6. Standard vs Custom Branded -->
-    <section class="section" id="editions" aria-labelledby="editions-title">
-      <div class="container">
-        <header class="section-head reveal">
-          <p class="eyebrow" data-i18n="editions.eyebrow"></p>
-          <h2 id="editions-title" data-i18n="editions.title"></h2>
-          <p class="section-sub" data-i18n="editions.subtitle"></p>
-        </header>
-        <div class="compare-card reveal">
-          <div class="compare-scroll">
-            <table class="compare-table">
-              <thead>
-                <tr>
-                  <th scope="col"><span data-i18n="editions.featureCol"></span></th>
-                  <th scope="col" class="col-std"><span data-i18n="editions.standardName"></span></th>
-                  <th scope="col" class="col-cst"><span data-i18n="editions.customName"></span></th>
-                </tr>
-              </thead>
-              <tbody>
-                <tr><th scope="row" data-i18n="editions.rows.0.label"></th><td><span class="pill" data-i18n="editions.rows.0.std"></span></td><td><span class="pill pill-hi" data-i18n="editions.rows.0.cst"></span></td></tr>
-                <tr><th scope="row" data-i18n="editions.rows.1.label"></th><td><span class="pill" data-i18n="editions.rows.1.std"></span></td><td><span class="pill pill-hi" data-i18n="editions.rows.1.cst"></span></td></tr>
-                <tr><th scope="row" data-i18n="editions.rows.2.label"></th><td><span class="pill" data-i18n="editions.rows.2.std"></span></td><td><span class="pill pill-hi" data-i18n="editions.rows.2.cst"></span></td></tr>
-                <tr><th scope="row" data-i18n="editions.rows.3.label"></th><td><span class="pill" data-i18n="editions.rows.3.std"></span></td><td><span class="pill pill-hi" data-i18n="editions.rows.3.cst"></span></td></tr>
-                <tr><th scope="row" data-i18n="editions.rows.4.label"></th><td><span class="pill" data-i18n="editions.rows.4.std"></span></td><td><span class="pill pill-hi" data-i18n="editions.rows.4.cst"></span></td></tr>
-                <tr><th scope="row" data-i18n="editions.rows.5.label"></th><td><span class="pill pill-mute" data-i18n="editions.rows.5.std"></span></td><td><span class="pill pill-hi" data-i18n="editions.rows.5.cst"></span></td></tr>
-              </tbody>
-            </table>
-          </div>
-          <p class="compare-note">
-            <svg class="icon icon-sm" aria-hidden="true" focusable="false"><use href="#i-spark"/></svg>
-            <span data-i18n="editions.note"></span>
-          </p>
-        </div>
-      </div>
-    </section>
-
-    <!-- 7. Customization Services -->
-    <section class="section section--tint" id="services" aria-labelledby="services-title">
-      <div class="container">
-        <header class="section-head reveal">
-          <p class="eyebrow" data-i18n="services.eyebrow"></p>
-          <h2 id="services-title" data-i18n="services.title"></h2>
-          <p class="section-sub" data-i18n="services.subtitle"></p>
-        </header>
-        <div class="services-grid">
-          <article class="service-card reveal">
-            <span class="service-level" aria-hidden="true">01</span>
-            <span class="icon-chip chip-violet"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-brush"/></svg></span>
-            <h3 data-i18n="services.items.0.title"></h3><p data-i18n="services.items.0.text"></p>
-          </article>
-          <article class="service-card reveal">
-            <span class="service-level" aria-hidden="true">02</span>
-            <span class="icon-chip chip-teal"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-sliders"/></svg></span>
-            <h3 data-i18n="services.items.1.title"></h3><p data-i18n="services.items.1.text"></p>
-          </article>
-          <article class="service-card service-card--team reveal">
-            <span class="service-level" aria-hidden="true">03</span>
-            <span class="team-badge"><svg class="icon icon-xs" aria-hidden="true" focusable="false"><use href="#i-users"/></svg><span data-i18n="services.badge"></span></span>
-            <span class="icon-chip chip-coral"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-compass"/></svg></span>
-            <h3 data-i18n="services.items.2.title"></h3><p data-i18n="services.items.2.text"></p>
-          </article>
-          <article class="service-card service-card--team reveal">
-            <span class="service-level" aria-hidden="true">04</span>
-            <span class="team-badge"><svg class="icon icon-xs" aria-hidden="true" focusable="false"><use href="#i-users"/></svg><span data-i18n="services.badge"></span></span>
-            <span class="icon-chip chip-sunny"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-crown"/></svg></span>
-            <h3 data-i18n="services.items.3.title"></h3><p data-i18n="services.items.3.text"></p>
-          </article>
-        </div>
+        <p class="pricing-note reveal" data-currency-note></p>
       </div>
     </section>
 
@@ -366,7 +504,7 @@
     </section>
 
     <!-- 9. FAQ -->
-    <section class="section section--white" id="faq" aria-labelledby="faq-title">
+    <section class="section" id="faq" aria-labelledby="faq-title">
       <div class="container">
         <header class="section-head reveal">
           <p class="eyebrow" data-i18n="faq.eyebrow"></p>

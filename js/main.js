@@ -68,7 +68,70 @@
     var metaDesc = $('meta[name="description"]');
     var desc = t('meta.description');
     if (metaDesc && desc) metaDesc.setAttribute('content', desc);
+    renderLists();
+    renderPricing();
     renderContact();
+  }
+
+  /* ---------- lists from data.js arrays (bullets, plan features) ---------- */
+
+  function renderLists() {
+    $$('[data-list]').forEach(function (ul) {
+      var items = lookup(currentDict(), ul.getAttribute('data-list')) || lookup(STRINGS.en || {}, ul.getAttribute('data-list')) || [];
+      ul.textContent = '';
+      items.forEach(function (text) {
+        var li = document.createElement('li');
+        li.innerHTML = '<svg class="icon icon-sm" aria-hidden="true" focusable="false"><use href="#i-check"/></svg>';
+        var span = document.createElement('span');
+        span.textContent = text;
+        li.appendChild(span);
+        ul.appendChild(li);
+      });
+    });
+  }
+
+  /* ---------- pricing (amounts from window.DW_PRICING) ---------- */
+
+  var PRICING = window.DW_PRICING || {};
+  var billing = { ready: 'month', custom: 'month' };
+
+  function money(n) {
+    if (typeof n !== 'number' || !isFinite(n)) return '—';
+    var s = n % 1 === 0 ? n.toLocaleString('en-US') : n.toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+    return (PRICING.currency || '$') + s;
+  }
+
+  function renderPricing() {
+    $$('.plan-card[data-plan]').forEach(function (card) {
+      var plan = card.getAttribute('data-plan');
+      var cfg = PRICING[plan] || {};
+      var toggle = $('.plan-toggle', card);
+      if (toggle) {
+        var periods = (toggle.getAttribute('data-periods') || '').split(',');
+        toggle.textContent = '';
+        periods.forEach(function (p) {
+          var b = document.createElement('button');
+          b.type = 'button';
+          b.className = 'plan-period' + (billing[plan] === p ? ' is-on' : '');
+          b.setAttribute('aria-pressed', billing[plan] === p ? 'true' : 'false');
+          b.textContent = t('pricing.periods.' + p) || p;
+          b.addEventListener('click', function () { billing[plan] = p; renderPricing(); });
+          toggle.appendChild(b);
+        });
+      }
+      var period = plan === 'team' ? 'month' : billing[plan];
+      var amount = plan === 'team' ? cfg.from : cfg[period];
+      $$('[data-amount]', card).forEach(function (el) { el.textContent = money(amount); });
+      $$('[data-per]', card).forEach(function (el) { el.textContent = ' ' + (t('pricing.per.' + period) || ''); });
+      $$('[data-setup]', card).forEach(function (el) { el.textContent = money(cfg.setup); });
+      var idx = plan === 'ready' ? 0 : plan === 'custom' ? 1 : 2;
+      $$('[data-note]', card).forEach(function (el) { el.textContent = t('pricing.plans.' + idx + '.notes.' + period) || ''; });
+      $$('[data-quota]', card).forEach(function (el) {
+        el.textContent = (t('pricing.plans.2.quota') || '').replace('{worlds}', String(cfg.worlds)).replace('{stories}', String(cfg.stories));
+      });
+    });
+    var note = $('[data-currency-note]');
+    if (note) note.textContent = (PRICING.currencyNote && (PRICING.currencyNote[state.lang] || PRICING.currencyNote.en)) || '';
   }
 
   function getStoredLang() {

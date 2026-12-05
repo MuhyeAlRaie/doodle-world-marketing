@@ -2,15 +2,38 @@
    Doodle World — Marketing site copy (EN / AR)
    All visible text lives here. Keys are dot-paths, e.g. "hero.title".
    "{year}" placeholders are replaced at runtime by js/main.js.
+
+   PRICES: edit window.DW_PRICING below (one place, both languages).
    ============================================================ */
+
+/* ---------------------------------------------------------- PRICES
+   Placeholder prices — replace with your final prices.
+   Numbers only (no commas). The currency symbol is shown before the amount. */
+window.DW_PRICING = {
+  currency: "$",              // e.g. "$", "JD ", "AED ", "SAR "
+  currencyNote: { en: "Prices in US dollars, excluding taxes.", ar: "الأسعار بالدولار الأمريكي ولا تشمل الضرائب." },
+
+  // Plan 1 — Ready-made worlds & stories (subscription)
+  ready: { day: 49, month: 149, year: 1490 },
+
+  // Plan 2 — Your own world & story
+  custom: {
+    setup: 1500,              // one-time: building the world + story, includes the first month
+    month: 199,               // then per month…
+    year: 1990                // …or per year
+  },
+
+  // Plan 3 — Your creative team (starting price per month)
+  team: { from: 2500, worlds: 2, stories: 4 }
+};
 
 window.DW_STRINGS = {
 
   /* ------------------------------------------------ ENGLISH -- */
   en: {
     meta: {
-      title: "Doodle World — by Vortigate",
-      description: "Doodle World by Vortigate turns children's paper drawings into living characters that play inside a magical interactive world on your venue's screen — a family magnet for cafés, restaurants, museums, hotels and more."
+      title: "Doodle World — Children's drawings star in their own stories",
+      description: "Doodle World by Vortigate turns children's drawings into living characters in magical 3D worlds — then into the heroes of a narrated story where every child hears their own name. Made for nurseries, schools and play venues."
     },
 
     a11y: {
@@ -24,10 +47,11 @@ window.DW_STRINGS = {
       brandTitle: "Doodle World",
       brandBy: "by Vortigate",
       how: "How It Works",
-      benefits: "Why Venues Love It",
-      sectors: "For Your Business",
-      worlds: "The Worlds",
-      gallery: "Gallery",
+      story: "Story Time",
+      audiences: "Who It's For",
+      occasions: "Occasions",
+      worlds: "Worlds",
+      pricing: "Pricing",
       faq: "FAQ",
       cta: "Request a Demo",
       launchDemo: "Launch Demo",
@@ -35,170 +59,180 @@ window.DW_STRINGS = {
     },
 
     hero: {
-      badge: "A premium attraction for family-friendly venues",
-      title: "Turn Every Child's Drawing Into a Living Adventure.",
-      subtitle: "A child draws on paper — and seconds later, that drawing comes alive and plays inside a magical interactive world on your venue's screen. No extra steps for your guests, just pure wonder.",
+      badge: "For nurseries, schools & play venues",
+      title: "Every Drawing Becomes a Hero in Its Own Story.",
+      subtitle: "Children draw on paper, snap it with a phone, and watch their drawing come alive in a magical 3D world. Then, with one tap, the whole group stars in a narrated story — and every child hears their own name.",
       ctaLaunch: "Launch Demo",
-      ctaPrimary: "Request a Demo",
-      ctaSecondary: "Explore the Worlds",
-      caption: "From crayon sketch to living character — in seconds."
+      ctaPrimary: "See Pricing",
+      ctaSecondary: "Request a Demo",
+      caption: "From crayon sketch to story hero — in minutes.",
+      ribbon: "Draw · Play · Tell"
     },
 
     how: {
       eyebrow: "How It Works",
-      title: "From Paper to Playground in Four Simple Steps",
-      subtitle: "Nothing for your guests to press and nothing for you to manage — the magic happens automatically, right before their eyes.",
+      title: "From Paper to Story in Four Simple Steps",
+      subtitle: "No app to install and nothing complicated to run — a screen, a phone and the children's imagination.",
       steps: [
-        {
-          title: "Draw",
-          text: "Every adventure begins with crayons and paper. Children draw whatever they love — a cat, a rocket, a friendly monster."
-        },
-        {
-          title: "Capture",
-          text: "The drawing is placed in front of the camera and captured automatically — no buttons, no waiting."
-        },
-        {
-          title: "Transform",
-          text: "In seconds, the drawing is magically turned into a lively character, ready to play."
-        },
-        {
-          title: "Explore",
-          text: "The character leaps into a magical interactive world on your screen, where it moves, dances and plays with guests."
-        }
+        { title: "Draw", text: "Every adventure starts with crayons and paper. Children draw whatever they love — a cat, a rocket, a friendly monster." },
+        { title: "Snap", text: "A teacher, staff member or parent scans the QR code on the screen and photographs the drawing. The background is removed automatically." },
+        { title: "Come Alive", text: "Seconds later the drawing jumps into the world on the big screen — walking, hopping, flying or swimming, just as the child chose." },
+        { title: "Story Time", text: "One tap starts a narrated story starring every drawing in the world, with music, movement and each child's name." }
       ]
     },
 
-    benefits: {
-      eyebrow: "Why Venues Love It",
-      title: "More Than an Attraction — a Memory-Maker",
-      subtitle: "Doodle World keeps families engaged, delighted and talking about your venue long after they leave.",
+    story: {
+      eyebrow: "New · Story Mode",
+      title: "One Tap — and the Children Are the Stars",
+      subtitle: "Story Mode turns everything the group has drawn into a short animated story, told by a narrator in Arabic or English.",
+      points: [
+        { title: "Everyone gets a part", text: "Whether 5 or 30 children took part, the story casts every drawing automatically — main roles, best friends and whole teams." },
+        { title: "Every child hears their name", text: "The narrator introduces each hero by name, and the names light up on screen. Pure pride." },
+        { title: "A special world for every story", text: "Each story plays in its own setting — a starry valley, a coral reef, a trip to the Moon — with music and effects." },
+        { title: "Interactive moments", text: "The narrator invites the room to count, clap and laugh along, so the whole group takes part." }
+      ],
+      mock: {
+        role: "Starring as the hero…",
+        name: "Sara!",
+        subtitle: "And the star rose up… and lit the whole sky again!",
+        credits: "The End · Starring"
+      },
+      note: "Stories last 2–3 minutes, so they fit circle time, a class break or an hourly show."
+    },
+
+    audiences: {
+      eyebrow: "Who It's For",
+      title: "Made for Places Where Children Learn and Play",
+      subtitle: "Doodle World fits the rhythm of your day — from morning circle to birthday parties.",
       items: [
         {
-          title: "Guest Engagement That Lasts",
-          text: "Children lean in, cheer and come back to draw again — families gather around your screen instead of waiting bored."
+          title: "Nurseries & Kindergartens",
+          text: "A magical circle-time ritual that builds confidence and language.",
+          bullets: ["Story time starring the whole class", "Children hear their names and feel proud", "Arabic and English narration", "A lovely moment to share at parents' events"]
         },
         {
-          title: "Sparks Creativity",
-          text: "Every visit starts with imagination. Drawing becomes the game itself, and children create more with every character they bring to life."
+          title: "Schools",
+          text: "Turns art, language and teamwork into one shared experience.",
+          bullets: ["Art and language lessons that end in a story", "Teams that cheer each other on", "Open days, reading weeks and school events", "A themed world and story for your curriculum"]
         },
         {
-          title: "Memorable Experiences",
-          text: "Guests don't just remember your venue — they remember the moment their own drawing waved back at them."
-        },
-        {
-          title: "Real Differentiation",
-          text: "A magical attraction most venues don't have. Give families a reason to pick you — and to talk about you."
-        },
-        {
-          title: "Family-Friendly Entertainment",
-          text: "Wholesome fun shared on one big screen — parents and children enjoy it together, at every age."
-        },
-        {
-          title: "Effortless to Operate",
-          text: "One staff member is all it takes. The experience runs on its own while your team keeps hosting guests."
-        },
-        {
-          title: "Interactive Storytelling",
-          text: "No two visits look alike: every drawing tells a new story inside your world, day after day."
+          title: "Play Areas & Play Venues",
+          text: "A signature attraction that keeps children busy and families coming back.",
+          bullets: ["Hourly story shows on the big screen", "Birthday parties where the guests are the heroes", "Parents relax while children create", "New worlds and stories bring families back"]
         }
-      ]
+      ],
     },
 
     sectors: {
-      eyebrow: "Designed for Your Business",
-      title: "One Attraction, Endless Venues",
-      subtitle: "Wherever families gather, Doodle World turns waiting time into wonder time.",
+      eyebrow: "Also Great For",
+      title: "A Family Magnet for Many Other Spaces",
+      subtitle: "Anywhere children wait, gather or celebrate, Doodle World turns that time into a memorable experience.",
       items: [
-        {
-          title: "Cafés & Coffee Shops",
-          text: "Turn quiet afternoons into family time. Kids play with their drawings while parents enjoy their coffee — and stay a little longer."
-        },
-        {
-          title: "Restaurants with Kids' Areas",
-          text: "Keep little guests happily busy before the food arrives and after the plates are cleared — and watch family visits grow."
-        },
-        {
-          title: "Museums & Visitor Centers",
-          text: "Add a playful, interactive layer that welcomes young visitors and connects them with your exhibitions and stories."
-        },
-        {
-          title: "Libraries & Educational Spaces",
-          text: "Celebrate children's creativity with an attraction that encourages drawing, reading and imagination."
-        },
-        {
-          title: "Hotels, Resorts & Holiday Parks",
-          text: "Give young guests a signature activity they'll remember — and ask for on every visit."
-        },
-        {
-          title: "Events & Exhibitions",
-          text: "Draw crowds to your booth or festival with a live, magical experience that stops passers-by in their tracks."
-        },
-        {
-          title: "Retail & Play Areas",
-          text: "Keep children delighted while parents shop in peace — and turn first visits into regular ones."
-        }
+        { title: "Cafés", text: "A drawing corner that keeps children happily busy while parents enjoy their coffee — and a reason for families to stay longer and come back." },
+        { title: "Restaurants", text: "Children draw while waiting for their food and watch their creations play on the screen. Calmer tables, happier families." },
+        { title: "Malls & Family Centers", text: "A crowd-pulling activity zone with hourly story shows that draws families in and keeps them on site longer." },
+        { title: "Hotels & Resorts", text: "A memorable highlight for the kids' club, with stories that star young guests and a world in your hotel's own style." },
+        { title: "Museums", text: "Children draw what they saw in the exhibition and watch it come alive in a themed world — learning that sticks." },
+        { title: "Libraries & Learning Centers", text: "Reading sessions that end with a story starring the children, encouraging a love of books and storytelling." },
+        { title: "Events & Exhibitions", text: "A day pass turns festivals, launches and family days into an interactive show with your brand in the world." }
+      ]
+    },
+
+    occasions: {
+      eyebrow: "Celebrations & Seasons",
+      title: "Made for Every Celebration",
+      subtitle: "Turn special days into a story the children will remember — with a world and a story that fit the occasion.",
+      items: [
+        { title: "Birthday Parties", text: "The birthday child stars as the hero and every guest joins the cast. A party moment families film and share." },
+        { title: "Christmas & New Year", text: "A snowy winter world and a holiday story where the children save the celebration together." },
+        { title: "Ramadan & Eid", text: "Lanterns, a crescent moon and a festive story about kindness and sharing — in Arabic and English." },
+        { title: "National Days", text: "Your country's colors and flags fill the world as the children star in a proud, joyful story." },
+        { title: "Graduation & End of Year", text: "A farewell story starring the whole class — the perfect finale for a ceremony or a parents' show." },
+        { title: "Holidays & Summer Camps", text: "Back-to-school welcomes, summer camps and holiday clubs: a shared story that helps every child feel part of the group." }
+      ],
+      note: "One event? Book a one-day pass. A yearly calendar of occasions? Ask us about a custom world and story — or your own creative team."
+    },
+
+    benefits: {
+      eyebrow: "Why It Works",
+      title: "More Than Screen Time — Creative Time",
+      subtitle: "Children don't just watch: they create the characters, star in the story and share the moment.",
+      items: [
+        { title: "Creativity & Imagination", text: "Every story begins with something a child imagined and drew with their own hands." },
+        { title: "Confidence & Belonging", text: "Seeing their drawing on the big screen and hearing their name makes every child feel seen." },
+        { title: "Bilingual Storytelling", text: "Narration and subtitles in Arabic or English — perfect for bilingual classrooms." },
+        { title: "Teamwork", text: "In bigger groups, children are split into teams that the story calls by name." },
+        { title: "Safe & Private", text: "No camera points at children — only their drawings are photographed. Drawings stay on your screen and are never published." },
+        { title: "Easy for Your Team", text: "Runs in the browser on your computer and screen or projector. Phones just scan a QR code — no app needed." },
+        { title: "Always Something New", text: "We keep adding new worlds and stories, so every visit feels fresh." }
       ]
     },
 
     worlds: {
-      eyebrow: "Explore the Worlds",
-      title: "Three Magical Worlds, Ready to Welcome Your Guests",
-      subtitle: "Hand-crafted, colorful and full of gentle surprises — guests can hop between worlds, and we can build one just for your brand.",
+      eyebrow: "The Worlds",
+      title: "Magical Worlds, Each With Its Own Story",
+      subtitle: "Ready-made worlds with growing story adventures — and we can build one just for you.",
       items: [
-        {
-          title: "Magical Garden",
-          text: "A colorful enchanted garden with blooming flowers, friendly mushrooms and fluttering butterflies — perfect for a first adventure."
-        },
-        {
-          title: "Underwater Adventure",
-          text: "Glide over coral reefs among rising bubbles and gentle sea friends swimming by."
-        },
-        {
-          title: "Outer Space",
-          text: "Float among twinkling stars, glowing planets and friendly asteroids in a calm cosmic ride."
-        }
+        { title: "Magical Garden", text: "Flowers, butterflies and friendly bugs. Story: The Lost Star — the friends must make the room laugh to send a fallen star home." },
+        { title: "Underwater Adventure", text: "Coral reefs and bubbles. Story: The Coral Treasure — a map in a bottle, a playful octopus-style trickster and a team that pushes the big rock." },
+        { title: "Outer Space", text: "Planets and rockets. Story: Trip to the Moon — the children count down the launch and plant a flag with all their names on it." }
       ]
     },
 
-    editions: {
-      eyebrow: "Two Editions",
-      title: "Standard or Custom Branded — You Choose",
-      subtitle: "Start with the ready-made experience, or make Doodle World unmistakably yours.",
-      featureCol: "What you get",
-      standardName: "Standard",
-      customName: "Custom Branded",
-      rows: [
-        { label: "The experience", std: "Ready-made experience", cst: "Ready-made experience" },
-        { label: "Branding", std: "Doodle World branding", cst: "Your logo, colors & fonts" },
-        { label: "Worlds", std: "Ready-made worlds", cst: "Selected or custom-built worlds" },
-        { label: "Screens & messages", std: "Default messages", cst: "Custom welcome & loading screens" },
-        { label: "Sounds & interactions", std: "Ready-made sounds", cst: "Custom sounds & interactions" },
-        { label: "Attribution mark", std: "—", cst: "Optional “Powered by Vortigate” mark" }
-      ],
-      note: "Both editions host up to 30 live characters at once — with automatic turnover as new drawings come to life."
-    },
-
-    services: {
-      eyebrow: "Customization Services",
-      title: "Make It Truly Yours",
-      subtitle: "Four levels of customization — from a touch of your brand to a world built from scratch.",
-      badge: "Built with our team",
-      items: [
+    pricing: {
+      eyebrow: "Pricing",
+      title: "Simple Plans for Every Space",
+      subtitle: "Start with our ready-made worlds, get a world and story made just for you, or have a full creative team on call.",
+      periods: { day: "Day", month: "Monthly", year: "Yearly" },
+      per: { day: "/ day", month: "/ month", year: "/ year" },
+      plans: [
         {
-          title: "Basic Branding",
-          text: "Your logo and colors on the ready-made experience — quick to set up and instantly recognizable."
+          name: "Ready Worlds",
+          badge: "Most popular",
+          desc: "All our worlds and story adventures, always growing.",
+          notes: { day: "Perfect for events, birthdays and open days.", month: "Cancel anytime.", year: "Best value — about two months free." },
+          features: [
+            "All ready-made worlds and stories",
+            "New worlds and stories added regularly",
+            "Story Mode with Arabic & English narration",
+            "Up to 30 drawings live in each world",
+            "Upload from any phone with a QR code",
+            "Setup guidance and support"
+          ],
+          cta: "Get Started"
         },
         {
-          title: "Experience Customization",
-          text: "Tailor welcome screens, messages and world selection to match your venue's character."
+          name: "Your Own World & Story",
+          badge: "Custom",
+          desc: "A world and a story designed around your space, your brand or your curriculum.",
+          setupLabel: "one-time creation",
+          setupNote: "Includes building your world and story, plus your first month.",
+          thenLabel: "then",
+          features: [
+            "1 custom world built for you",
+            "1 custom narrated story (Arabic & English)",
+            "Your logo, colors and characters",
+            "Private to your nursery, school or venue",
+            "Story Mode, phone upload, up to 30 drawings",
+            "Monthly or yearly — cancel anytime"
+          ],
+          cta: "Plan My World"
         },
         {
-          title: "Custom Environment",
-          text: "A magical world designed and built around your brand, your story and your space."
-        },
-        {
-          title: "Advanced Custom Experience",
-          text: "A fully bespoke experience — worlds, sounds and interactions crafted end-to-end with our team."
+          name: "Your Creative Team",
+          badge: "For groups & chains",
+          fromLabel: "From",
+          desc: "Like hiring an employee — except you get a whole team of designers, story writers and developers dedicated to your company.",
+          quota: "{worlds} custom worlds + {stories} custom stories every month",
+          features: [
+            "Dedicated designers, writers and developers",
+            "New custom worlds and stories every month",
+            "Seasonal content: Ramadan, Eid, national days, back to school",
+            "Branded for every branch",
+            "Monthly planning session",
+            "Priority support"
+          ],
+          cta: "Talk to Us"
         }
       ]
     },
@@ -206,54 +240,31 @@ window.DW_STRINGS = {
     gallery: {
       eyebrow: "Gallery",
       title: "Moments from the Magic",
-      subtitle: "A peek at the wonder Doodle World brings to venues like yours."
+      subtitle: "A peek at the wonder Doodle World brings to children's spaces."
     },
 
     faq: {
       eyebrow: "FAQ",
       title: "Frequently Asked Questions",
       items: [
-        {
-          q: "How does it work?",
-          a: "A child draws something on paper, the drawing is placed in front of the camera and captured automatically, and within seconds it appears as a living character inside a magical interactive world on your screen."
-        },
-        {
-          q: "Do children need their own phones?",
-          a: "No — one large screen at the venue is all guests see, operated by your staff. Children simply draw, watch and play."
-        },
-        {
-          q: "Does it need an internet connection?",
-          a: "Only for the first-time setup. After that it runs fully offline, so it works anywhere in your venue, all day long."
-        },
-        {
-          q: "How are drawings transformed?",
-          a: "Each drawing is automatically captured and turned into a living character within seconds. Drawings stay private at your venue — nothing is shared or published."
-        },
-        {
-          q: "Can we customize it with our branding?",
-          a: "Yes — from adding your logo and colors to fully branded screens, worlds and sounds. There are four customization levels, described above."
-        },
-        {
-          q: "Can you build a new world for our business?",
-          a: "Absolutely. Our team designs and builds themed worlds around your brand, your space and your guests — from a custom garden to a whole branded universe."
-        },
-        {
-          q: "What hardware is required?",
-          a: "A computer with a webcam connected to a large screen — that's it. Our team handles the setup and shows your staff how to run the experience."
-        },
-        {
-          q: "How many characters can appear together?",
-          a: "Up to 30 live characters at the same time. When the world fills up, older characters gracefully make room for new ones — so the fun never stops."
-        }
+        { q: "How does it work?", a: "Children draw on paper. A teacher, staff member or parent scans the QR code on the screen and photographs the drawing. Within seconds it appears as a living character in the world — and one tap turns everyone's drawings into a narrated story." },
+        { q: "What equipment do we need?", a: "A computer with Chrome or Edge connected to a TV, large screen or projector, an internet connection, and any smartphone to photograph the drawings. Speakers make story time even better." },
+        { q: "Do children need their own phones?", a: "No. One phone held by a teacher or staff member is enough. At play venues, parents can also scan the code themselves." },
+        { q: "Is it safe for children?", a: "Yes. Only the drawing is photographed — never the child. The picture travels to your screen, is saved only on your own computer and is deleted from our relay straight away. First names are optional." },
+        { q: "How does Story Mode work?", a: "When the group is ready, press “Start the story”. Every drawing in the world gets a part automatically, the narrator introduces each child by name, and a 2–3 minute animated story plays in its own special world." },
+        { q: "Which languages are supported?", a: "Arabic and English — the screens, the narrator's voice and the subtitles." },
+        { q: "How many children can take part?", a: "Up to 30 drawings live in a world at once, and all of them can star in the same story. When the world is full, the oldest drawing makes room for the newest." },
+        { q: "Can you build a world and story for us?", a: "Yes. With “Your Own World & Story” we design a world and a story around your space, brand or curriculum. With “Your Creative Team” you get new custom worlds and stories every month." },
+        { q: "Can we cancel our subscription?", a: "Yes. Monthly and yearly subscriptions can be cancelled at any time — just let us know." }
       ]
     },
 
     contact: {
       eyebrow: "Contact & Demo",
-      title: "Request a Demo",
-      subtitle: "See the magic live — tell us about your venue and we'll prepare a demo that fits it, online or on-site.",
-      panelTitle: "Let's Bring the Magic to Your Venue",
-      panelText: "Share a few details about your venue and we'll prepare a live demo tailored to it.",
+      title: "Book a Demo or Get a Quote",
+      subtitle: "Tell us about your nursery, school or play venue and we'll show you the magic — online or on-site.",
+      panelTitle: "Let's Bring Story Time to Your Children",
+      panelText: "Share a few details — how many children, your space and the plan you're interested in — and we'll prepare a live demo.",
       emailLabel: "Email",
       whatsappLabel: "WhatsApp",
       phoneLabel: "Phone",
@@ -266,7 +277,7 @@ window.DW_STRINGS = {
 
     footer: {
       brandLine: "Doodle World — by Vortigate",
-      tagline: "Turning children's drawings into living adventures — in cafés, museums, hotels and beyond.",
+      tagline: "Children's drawings that come alive and star in their own stories — in nurseries, schools and play venues.",
       rights: "© {year} Vortigate. All rights reserved."
     }
   },
@@ -274,196 +285,207 @@ window.DW_STRINGS = {
   /* ------------------------------------------------- ARABIC -- */
   ar: {
     meta: {
-      title: "Doodle World — من Vortigate",
-      description: "حوّل Doodle World من Vortigate رسومات الأطفال على الورق إلى شخصيات حية تتحرك داخل عالم تفاعلي ساحر على شاشة مكانكم — وسيلة جذب للعائلات في المقاهي والمطاعم والمتاحف والفنادق وأكثر."
+      title: "Doodle World — رسومات الأطفال أبطال قصصهم",
+      description: "Doodle World من Vortigate يحوّل رسومات الأطفال إلى شخصيات حية في عوالم ثلاثية الأبعاد، ثم إلى أبطال قصة مروية يسمع فيها كل طفل اسمه. مصمم للحضانات والمدارس وأماكن لعب الأطفال."
     },
 
     a11y: {
-      skip: "تخطَّ إلى المحتوى الرئيسي",
+      skip: "انتقل إلى المحتوى الرئيسي",
       nav: "القائمة الرئيسية",
-      langSwitch: "تبديل اللغة إلى الإنجليزية",
+      langSwitch: "التبديل إلى اللغة الإنجليزية",
       menu: "فتح القائمة"
     },
 
     nav: {
       brandTitle: "Doodle World",
       brandBy: "من Vortigate",
-      how: "كيف تعمل",
-      benefits: "لماذا يعشقها أصحاب الأماكن",
-      sectors: "لأعمالكم",
+      how: "كيف يعمل",
+      story: "وقت القصة",
+      audiences: "لمن صُمّم",
+      occasions: "المناسبات",
       worlds: "العوالم",
-      gallery: "المعرض",
+      pricing: "الأسعار",
       faq: "الأسئلة الشائعة",
       cta: "اطلبوا عرضًا تجريبيًا",
-      launchDemo: "شغّلوا العرض التجريبي",
+      launchDemo: "جرّب العرض",
       langLabel: "English"
     },
 
     hero: {
-      badge: "وسيلة جذب مميزة للأماكن الصديقة للعائلات",
-      title: "حوّل رسومات الأطفال إلى مغامرات تفاعلية تنبض بالحياة.",
-      subtitle: "يرسم الطفل على ورقة — وبعد ثوانٍ تنبض رسومته بالحياة وتلعب داخل عالم تفاعلي ساحر على شاشة مكانكم. لا خطوات إضافية على ضيوفكم، فقط دهشة وسحر.",
-      ctaLaunch: "شغّلوا العرض التجريبي",
-      ctaPrimary: "اطلبوا عرضًا تجريبيًا",
-      ctaSecondary: "استكشفوا العوالم",
-      caption: "من رسمة الألوان إلى شخصية حية — خلال ثوانٍ."
+      badge: "للحضانات والمدارس وأماكن لعب الأطفال",
+      title: "كل رسمة تصبح بطلة في قصتها.",
+      subtitle: "يرسم الأطفال على الورق، تُصوَّر الرسمة بالهاتف، فتظهر حيّة داخل عالم ساحر ثلاثي الأبعاد. وبضغطة زر واحدة تصبح المجموعة كلها أبطال قصة يرويها راوٍ — ويسمع كل طفل اسمه.",
+      ctaLaunch: "جرّب العرض",
+      ctaPrimary: "شاهد الأسعار",
+      ctaSecondary: "اطلبوا عرضًا تجريبيًا",
+      caption: "من رسمة بالألوان إلى بطل قصة — خلال دقائق.",
+      ribbon: "ارسم · العب · احكِ"
     },
 
     how: {
-      eyebrow: "كيف تعمل",
-      title: "من الورقة إلى العالم المرح في أربع خطوات بسيطة",
-      subtitle: "لا شيء يضغطه ضيوفكم ولا شيء تديروه أنتم — يحدث السحر تلقائيًا أمام أعينهم.",
+      eyebrow: "كيف يعمل",
+      title: "من الورقة إلى القصة في أربع خطوات بسيطة",
+      subtitle: "لا تطبيق للتثبيت ولا تشغيل معقّد — شاشة، وهاتف، وخيال الأطفال.",
       steps: [
-        {
-          title: "الرسم",
-          text: "تبدأ كل مغامرة بألوان وورقة. يرسم الأطفال ما يحبون — قطةً، أو صاروخًا، أو وحشًا لطيفًا."
-        },
-        {
-          title: "الالتقاط",
-          text: "يوضع الرسم أمام الكاميرا فيُلتقط تلقائيًا — دون أزرار ولا انتظار."
-        },
-        {
-          title: "التحويل",
-          text: "خلال ثوانٍ، يتحول الرسم كأنه بسحر إلى شخصية مرحة جاهزة للعب."
-        },
-        {
-          title: "الاستكشاف",
-          text: "تقفز الشخصية إلى عالم تفاعلي ساحر على شاشتكم، حيث تتحرك وتتراقص وتلعب مع الضيوف."
-        }
+        { title: "ارسم", text: "تبدأ كل مغامرة بالألوان والورق. يرسم الأطفال ما يحبون — قطة، صاروخًا، أو وحشًا لطيفًا." },
+        { title: "صوّر", text: "تمسح المعلمة أو أحد الموظفين أو الأهل رمز QR الظاهر على الشاشة وتصوّر الرسمة، وتُزال الخلفية تلقائيًا." },
+        { title: "تنبض بالحياة", text: "بعد ثوانٍ تقفز الرسمة إلى العالم على الشاشة الكبيرة — تمشي أو تقفز أو تطير أو تسبح، كما اختار الطفل." },
+        { title: "وقت القصة", text: "ضغطة واحدة تبدأ قصة مروية أبطالها كل الرسومات في العالم، مع موسيقى وحركة واسم كل طفل." }
       ]
     },
 
-    benefits: {
-      eyebrow: "لماذا يعشقها أصحاب الأماكن",
-      title: "أكثر من وسيلة جذب — صانع ذكريات",
-      subtitle: "يجعل Doodle World العائلات أكثر تفاعلًا وبهجة، ويجعل مكانكم حديثهم بعد أن يرحلوا.",
+    story: {
+      eyebrow: "جديد · وضع القصة",
+      title: "ضغطة واحدة — والأطفال هم الأبطال",
+      subtitle: "يحوّل وضع القصة كل ما رسمته المجموعة إلى قصة متحركة قصيرة يرويها راوٍ بالعربية أو الإنجليزية.",
+      points: [
+        { title: "لكل طفل دور", text: "سواء شارك 5 أطفال أو 30، توزّع القصة الأدوار على كل الرسومات تلقائيًا — أبطال رئيسيون وأصدقاء وفرق كاملة." },
+        { title: "كل طفل يسمع اسمه", text: "يعرّف الراوي كل بطل باسمه، وتضيء الأسماء على الشاشة. فخر خالص." },
+        { title: "عالم خاص لكل قصة", text: "تجري كل قصة في مكانها الخاص — وادٍ تحت النجوم، شعاب مرجانية، رحلة إلى القمر — مع موسيقى ومؤثرات." },
+        { title: "لحظات تفاعلية", text: "يدعو الراوي الحضور إلى العدّ والتصفيق والضحك معًا، فتشارك المجموعة كلها." }
+      ],
+      mock: {
+        role: "في دور البطل…",
+        name: "سارة!",
+        subtitle: "فارتفعت النجمة عاليًا… وأضاءت السماء من جديد!",
+        credits: "النهاية · بطولة"
+      },
+      note: "تستغرق القصة 2–3 دقائق، فتناسب وقت الحلقة الصباحية أو استراحة الصف أو عرضًا كل ساعة."
+    },
+
+    audiences: {
+      eyebrow: "لمن صُمّم",
+      title: "صُمّم للأماكن التي يتعلم فيها الأطفال ويلعبون",
+      subtitle: "يندمج Doodle World في إيقاع يومكم — من الحلقة الصباحية إلى حفلات أعياد الميلاد.",
       items: [
         {
-          title: "تفاعل يدوم مع الضيوف",
-          text: "يشارك الأطفال بحماس ويعودون للرسم مرة بعد مرة — وتجتمع العائلات حول شاشتكم بدلًا من الانتظار بالملل."
+          title: "الحضانات ورياض الأطفال",
+          text: "طقس سحري لوقت الحلقة يبني الثقة واللغة.",
+          bullets: ["وقت قصة أبطاله الصف كله", "يسمع الأطفال أسماءهم ويشعرون بالفخر", "رواية بالعربية والإنجليزية", "لحظة جميلة تُعرض في فعاليات الأهالي"]
         },
         {
-          title: "يشعل خيال الأطفال",
-          text: "تبدأ كل زيارة بالخيال؛ فيغدو الرسم هو اللعبة نفسها، ويبدع الأطفال أكثر مع كل شخصية ينبضونها بالحياة."
+          title: "المدارس",
+          text: "يجمع الفن واللغة والعمل الجماعي في تجربة واحدة مشتركة.",
+          bullets: ["حصص فن ولغة تنتهي بقصة", "فرق يشجّع بعضها بعضًا", "الأيام المفتوحة وأسابيع القراءة والفعاليات", "عالم وقصة بموضوع منهجكم"]
         },
         {
-          title: "تجارب لا تُنسى",
-          text: "الزوار لا يتذكرون مكانكم فحسب، بل يتذكرون اللحظة التي لوّحت لهم فيها رسومتهم."
-        },
-        {
-          title: "تميّز حقيقي",
-          text: "وسيلة جذب ساحرة يقلّ امتلاكها بين الأماكن؛ امنحوا العائلات سببًا لاختياركم — وللحديث عنكم."
-        },
-        {
-          title: "ترفيه عائلي للجميع",
-          text: "متعة مشتركة على شاشة واحدة كبيرة — يستمتع بها الوالدان والأطفال معًا وفي كل الأعمار."
-        },
-        {
-          title: "تشغيل بلا عناء",
-          text: "يكفي موظف واحد لتشغيلها؛ فالتجربة تسير من تلقاء نفسها بينما يواصل فريقكم استقبال الضيوف."
-        },
-        {
-          title: "حكاية تفاعلية متجددة",
-          text: "لا تشبه زيارةٌ زيارةً: كل رسمة تحكي قصة جديدة داخل عالمكم، يومًا بعد يوم."
+          title: "أماكن اللعب و Play Venues",
+          text: "معلم جذب مميز يُبقي الأطفال منشغلين ويعيد العائلات مرة بعد مرة.",
+          bullets: ["عروض قصص على الشاشة الكبيرة كل ساعة", "حفلات أعياد ميلاد يكون الضيوف أبطالها", "الأهل يرتاحون بينما يبدع الأطفال", "عوالم وقصص جديدة تعيد العائلات"]
         }
-      ]
+      ],
     },
 
     sectors: {
-      eyebrow: "صُممت لأعمالكم",
-      title: "وسيلة جذب واحدة… ومقاصد لا تنتهي",
-      subtitle: "أينما تجمعت العائلات، يحوّل Doodle World أوقات الانتظار إلى لحظات دهشة.",
+      eyebrow: "يناسب أيضًا",
+      title: "عامل جذب للعائلات في أماكن كثيرة أخرى",
+      subtitle: "أينما ينتظر الأطفال أو يجتمعون أو يحتفلون، يحوّل Doodle World ذلك الوقت إلى تجربة لا تُنسى.",
       items: [
-        {
-          title: "المقاهي ودور القهوة",
-          text: "حوّلوا الأمسيات الهادئة إلى وقت عائلي ممتع؛ يلعب الأطفال برسوماتهم بينما يستمتع الوالدان بقهوتهم — ويطيلون جلستهم."
-        },
-        {
-          title: "المطاعم ذات الأماكن المخصصة للأطفال",
-          text: "أبقوا الصغار منشغلين بسرور قبل وصول الطعام وبعد رفع الأطباق — وشاهدوا زيارات العائلات تتنامى."
-        },
-        {
-          title: "المتاحف ومراكز الزوار",
-          text: "أضيفوا طبقة تفاعلية ممتعة ترحّب بالزوار الصغار وتصلهم بمعارضكم وقصصكم."
-        },
-        {
-          title: "المكتبات والمساحات التعليمية",
-          text: "احتفلوا بإبداع الأطفال بوسيلة تشجع على الرسم والقراءة والخيال."
-        },
-        {
-          title: "الفنادق والمنتجعات والقرى السياحية",
-          text: "قدّموا لضيوفكم الصغار نشاطًا مميزًا يتذكرونه — ويسألون عنه في كل زيارة."
-        },
-        {
-          title: "الفعاليات والمعارض",
-          text: "اجذبوا الحشود إلى جناحكم أو مهرجانكم بتجربة حية ساحرة توقِف المارّة."
-        },
-        {
-          title: "متاجر التجزئة ومناطق اللعب",
-          text: "أبقوا الأطفال مبهجين بينما يتسوق الوالدان براحة — وحوّلوا الزيارة الأولى إلى عادة."
-        }
+        { title: "المقاهي", text: "ركن رسم يُبقي الأطفال منشغلين بسعادة بينما يستمتع الأهل بقهوتهم — وسبب لتبقى العائلات أطول وتعود مجددًا." },
+        { title: "المطاعم", text: "يرسم الأطفال أثناء انتظار الطعام ويشاهدون رسوماتهم تلعب على الشاشة. طاولات أهدأ وعائلات أسعد." },
+        { title: "المراكز التجارية ومراكز العائلات", text: "منطقة نشاط تجذب الزوار، مع عروض قصص كل ساعة تستقطب العائلات وتُبقيها في المكان لوقت أطول." },
+        { title: "الفنادق والمنتجعات", text: "لحظة مميزة في نادي الأطفال، بقصص أبطالها الضيوف الصغار وعالم بطابع فندقكم الخاص." },
+        { title: "المتاحف", text: "يرسم الأطفال ما شاهدوه في المعرض ويرونه ينبض بالحياة في عالم بنفس الموضوع — تعلّم يبقى في الذاكرة." },
+        { title: "المكتبات ومراكز التعلّم", text: "جلسات قراءة تنتهي بقصة أبطالها الأطفال، فتعزز حب الكتب والحكايات." },
+        { title: "الفعاليات والمعارض", text: "اشتراك اليوم الواحد يحوّل المهرجانات وحفلات الإطلاق والأيام العائلية إلى عرض تفاعلي بهوية علامتكم." }
+      ]
+    },
+
+    occasions: {
+      eyebrow: "المناسبات والمواسم",
+      title: "مصمَّم لكل مناسبة",
+      subtitle: "حوّلوا الأيام المميزة إلى قصة لا ينساها الأطفال — بعالم وقصة يناسبان المناسبة.",
+      items: [
+        { title: "أعياد الميلاد", text: "صاحب عيد الميلاد هو بطل القصة، وكل الضيوف يشاركونه الأدوار. لحظة يصوّرها الأهل ويشاركونها." },
+        { title: "الكريسماس ورأس السنة", text: "عالم شتوي مثلج وقصة احتفالية ينقذ فيها الأطفال الاحتفال معًا." },
+        { title: "رمضان والعيد", text: "فوانيس وهلال وقصة احتفالية عن العطاء والمشاركة — بالعربية والإنجليزية." },
+        { title: "الأعياد الوطنية", text: "ألوان وطنكم وأعلامه تملأ العالم، والأطفال أبطال قصة مليئة بالفخر والفرح." },
+        { title: "التخرّج ونهاية العام", text: "قصة وداع أبطالها الصف كله — ختام مثالي لحفل التخرّج أو عرض الأهالي." },
+        { title: "العطلات والمخيّمات الصيفية", text: "استقبال العودة إلى المدارس، والمخيّمات الصيفية، ونوادي العطلات: قصة مشتركة تُشعر كل طفل بأنه جزء من المجموعة." }
+      ],
+      note: "مناسبة واحدة؟ احجزوا اشتراك اليوم الواحد. تقويم سنوي من المناسبات؟ اسألونا عن عالم وقصة مخصصين — أو فريقكم الإبداعي."
+    },
+
+    benefits: {
+      eyebrow: "لماذا ينجح",
+      title: "أكثر من وقت أمام الشاشة — إنه وقت إبداع",
+      subtitle: "الأطفال لا يشاهدون فقط: هم من يصنعون الشخصيات، ويؤدّون البطولة، ويتشاركون اللحظة.",
+      items: [
+        { title: "الإبداع والخيال", text: "كل قصة تبدأ بشيء تخيّله طفل ورسمه بيديه." },
+        { title: "الثقة والانتماء", text: "رؤية الرسمة على الشاشة الكبيرة وسماع الاسم يجعلان كل طفل يشعر بأنه مرئي ومهم." },
+        { title: "رواية بلغتين", text: "رواية وترجمة نصية بالعربية أو الإنجليزية — مثالية للصفوف ثنائية اللغة." },
+        { title: "العمل الجماعي", text: "في المجموعات الكبيرة يُقسَّم الأطفال إلى فرق تناديها القصة بأسمائها." },
+        { title: "آمن وخاص", text: "لا كاميرا موجّهة إلى الأطفال — تُصوَّر الرسومات فقط. تبقى الرسومات على شاشتكم ولا تُنشر أبدًا." },
+        { title: "سهل لفريقكم", text: "يعمل في المتصفح على حاسوبكم وشاشتكم أو جهاز العرض. الهواتف تمسح رمز QR فقط — دون أي تطبيق." },
+        { title: "دائمًا شيء جديد", text: "نضيف عوالم وقصصًا جديدة باستمرار، فتبدو كل زيارة مختلفة." }
       ]
     },
 
     worlds: {
-      eyebrow: "استكشفوا العوالم",
-      title: "ثلاثة عوالم ساحرة على استعداد لاستقبال ضيوفكم",
-      subtitle: "عوالم مصنوعة بعناية، ملوّنة، مليئة بالمفاجآت اللطيفة — يستطيع الضيوف التنقل بينها، ويمكننا بناء عالم خصيصًا لعلامتكم.",
+      eyebrow: "العوالم",
+      title: "عوالم ساحرة، لكل منها قصته",
+      subtitle: "عوالم جاهزة مع مغامرات قصصية تتزايد باستمرار — ويمكننا بناء عالم خاص بكم.",
       items: [
-        {
-          title: "الحديقة الساحرة",
-          text: "حديقة مفعمة بالألوان، بأزهار متفتحة وفطر ودود وفراشات متراقصة — مثالية لأول مغامرة."
-        },
-        {
-          title: "مغامرة تحت البحر",
-          text: "انسيوا فوق الشعاب المرجانية بين فقاعات صاعدة وأصدقاء بحريين لطفاء يسبحون حولكم."
-        },
-        {
-          title: "الفضاء الخارجي",
-          text: "تأملوا بين النجوم المتلألئة والكواكب المتوهجة والنيازك الودودة في رحلة فضائية هادئة."
-        }
+        { title: "الحديقة السحرية", text: "أزهار وفراشات وحشرات لطيفة. القصة: النجمة الضائعة — على الأصدقاء أن يُضحكوا الجميع لتعود نجمة سقطت إلى السماء." },
+        { title: "مغامرة تحت الماء", text: "شعاب مرجانية وفقاعات. القصة: كنز الشعاب — خريطة في زجاجة، ومشاكس ظريف، وفريق يدفع الصخرة الكبيرة." },
+        { title: "الفضاء الخارجي", text: "كواكب وصواريخ. القصة: رحلة إلى القمر — يعدّ الأطفال تنازليًا للانطلاق ويرفعون علمًا عليه أسماؤهم جميعًا." }
       ]
     },
 
-    editions: {
-      eyebrow: "نسختان للاختيار",
-      title: "قياسية أو مخصصة بعلامتكم — القرار لكم",
-      subtitle: "ابدؤوا بالتجربة الجاهزة، أو اجعلوا Doodle World يحمل بصمتكم بلا لبس.",
-      featureCol: "ما تحصلون عليه",
-      standardName: "القياسية",
-      customName: "المخصصة بعلامتكم",
-      rows: [
-        { label: "التجربة", std: "تجربة جاهزة للاستخدام", cst: "تجربة جاهزة للاستخدام" },
-        { label: "الهوية البصرية", std: "هوية Doodle World", cst: "شعاركم وألوانكم وخطوطكم" },
-        { label: "العوالم", std: "عوالم جاهزة", cst: "عوالم مختارة أو مبنية خصيصًا" },
-        { label: "الشاشات والرسائل", std: "رسائل افتراضية", cst: "شاشات ترحيب وتحميل مخصصة" },
-        { label: "الأصوات والتفاعلات", std: "أصوات جاهزة", cst: "أصوات وتفاعلات مخصصة" },
-        { label: "علامة النسبة", std: "—", cst: "علامة «Powered by Vortigate» اختيارية" }
-      ],
-      note: "كلتا النسختين تستضيفان حتى ٣٠ شخصية حية في الوقت نفسه — مع تجديد تلقائي كلما تنبضت رسومات جديدة بالحياة."
-    },
-
-    services: {
-      eyebrow: "خدمات التخصيص",
-      title: "اجعلوها تحمل بصمتكم",
-      subtitle: "أربعة مستويات من التخصيص — من لمسة من علامتكم إلى عالم يُبنى من الصفر.",
-      badge: "تُبنى بالتعاون مع فريقنا",
-      items: [
+    pricing: {
+      eyebrow: "الأسعار",
+      title: "خطط بسيطة تناسب كل مكان",
+      subtitle: "ابدأوا بعوالمنا الجاهزة، أو احصلوا على عالم وقصة مصممين لكم خصيصًا، أو فريق إبداعي كامل في خدمتكم.",
+      periods: { day: "يوم", month: "شهري", year: "سنوي" },
+      per: { day: "/ يوم", month: "/ شهريًا", year: "/ سنويًا" },
+      plans: [
         {
-          title: "الهوية الأساسية",
-          text: "شعاركم وألوانكم على التجربة الجاهزة — إعداد سريع وحضور واضح من أول نظرة."
+          name: "العوالم الجاهزة",
+          badge: "الأكثر طلبًا",
+          desc: "كل عوالمنا ومغامراتنا القصصية، وتزداد باستمرار.",
+          notes: { day: "مثالي للفعاليات وأعياد الميلاد والأيام المفتوحة.", month: "يمكن الإلغاء في أي وقت.", year: "القيمة الأفضل — نحو شهرين مجانًا." },
+          features: [
+            "كل العوالم والقصص الجاهزة",
+            "عوالم وقصص جديدة تُضاف باستمرار",
+            "وضع القصة برواية عربية وإنجليزية",
+            "حتى 30 رسمة حية في كل عالم",
+            "رفع الرسومات من أي هاتف عبر رمز QR",
+            "إرشاد في الإعداد ودعم فني"
+          ],
+          cta: "ابدأ الآن"
         },
         {
-          title: "تخصيص التجربة",
-          text: "كيّفوا شاشات الترحيب والرسائل والعوالم المختارة لتتوافق مع روح مكانكم."
+          name: "عالمك وقصتك الخاصة",
+          badge: "مخصص",
+          desc: "عالم وقصة مصممان حول مكانكم أو علامتكم التجارية أو منهجكم.",
+          setupLabel: "تكلفة إنشاء لمرة واحدة",
+          setupNote: "تشمل بناء عالمكم وقصتكم، واشتراك الشهر الأول.",
+          thenLabel: "ثم",
+          features: [
+            "عالم واحد مخصص مبني لكم",
+            "قصة واحدة مخصصة مروية (عربي وإنجليزي)",
+            "شعاركم وألوانكم وشخصياتكم",
+            "خاص بحضانتكم أو مدرستكم أو مكانكم",
+            "وضع القصة، الرفع بالهاتف، حتى 30 رسمة",
+            "شهريًا أو سنويًا — والإلغاء متى شئتم"
+          ],
+          cta: "خطّط لعالمي"
         },
         {
-          title: "عالم مخصص لعلامتكم",
-          text: "عالم ساحر يُصمم ويُبنى حول علامتكم وقصتكم ومساحتكم."
-        },
-        {
-          title: "تجربة متقدمة مخصصة بالكامل",
-          text: "تجربة فريدة من نوعها — عوالم وأصوات وتفاعلات يصوغها فريقنا من البداية إلى النهاية خصيصًا لكم."
+          name: "فريقك الإبداعي",
+          badge: "للمجموعات والفروع",
+          fromLabel: "يبدأ من",
+          desc: "كأنه موظف لديكم — لكنه فريق كامل من المصممين وكتّاب القصص والمطورين مخصّص لشركتكم.",
+          quota: "{worlds} عوالم مخصصة + {stories} قصص مخصصة كل شهر",
+          features: [
+            "مصممون وكتّاب ومطورون مخصّصون لكم",
+            "عوالم وقصص مخصصة جديدة كل شهر",
+            "محتوى موسمي: رمضان، العيد، الأعياد الوطنية، العودة إلى المدارس",
+            "بهوية كل فرع من فروعكم",
+            "جلسة تخطيط شهرية",
+            "دعم بأولوية"
+          ],
+          cta: "تحدثوا معنا"
         }
       ]
     },
@@ -471,54 +493,31 @@ window.DW_STRINGS = {
     gallery: {
       eyebrow: "المعرض",
       title: "لحظات من السحر",
-      subtitle: "لمحة عن الدهشة التي يضيفها Doodle World إلى أماكن مثل مكانكم."
+      subtitle: "لمحة عن الدهشة التي يضيفها Doodle World إلى أماكن الأطفال."
     },
 
     faq: {
       eyebrow: "الأسئلة الشائعة",
       title: "أسئلة يتكرر طرحها",
       items: [
-        {
-          q: "كيف تعمل التجربة؟",
-          a: "يرسم الطفل شيئًا على الورق، ثم يوضع الرسم أمام الكاميرا فيُلتقط تلقائيًا، وبعد ثوانٍ قليلة يظهر كشخصية حية داخل عالم تفاعلي ساحر على شاشتكم."
-        },
-        {
-          q: "هل يحتاج الأطفال إلى هواتفهم؟",
-          a: "لا — شاشة واحدة كبيرة في المكان هي كل ما يراه الضيوف، ويشغّلها فريقكم. الأطفال يرسمون ويشاهدون ويلعبون فقط."
-        },
-        {
-          q: "هل تحتاج التجربة إلى اتصال بالإنترنت؟",
-          a: "فقط عند الإعداد الأول. بعدها تعمل التجربة دون اتصال بالإنترنت تمامًا، فتعمل في أي مكان داخل منشأتكم وطوال اليوم."
-        },
-        {
-          q: "كيف تتحول الرسومات؟",
-          a: "يُلتقط كل رسم تلقائيًا ويتحول إلى شخصية حية خلال ثوانٍ. وتبقى الرسومات خاصة في مكانكم — لا يُشارك شيء ولا يُنشر."
-        },
-        {
-          q: "هل يمكننا تخصيصها بعلامتنا التجارية؟",
-          a: "نعم — من إضافة شعاركم وألوانكم إلى شاشات وعوالم وأصوات تحمل علامتكم بالكامل. لدينا أربعة مستويات للتخصيص موضحة أعلاه."
-        },
-        {
-          q: "هل يمكنكم بناء عالم جديد لأعمالنا؟",
-          a: "بالتأكيد. يصمم فريقنا العوالم ويبنيها بما يناسب علامتكم ومساحتكم وضيوفكم — من حديقة مخصصة إلى عالم متكامل بهويتكم."
-        },
-        {
-          q: "ما الأجهزة المطلوبة؟",
-          a: "حاسوب بكاميرا متصل بشاشة كبيرة — هذا كل شيء. يتولى فريقنا الإعداد ويعرّف موظفيكم بطريقة تشغيل التجربة."
-        },
-        {
-          q: "كم شخصية يمكن أن تظهر معًا؟",
-          a: "حتى ٣٠ شخصية حية في الوقت نفسه. وعندما يمتلئ العالم، تحلّ الشخصيات الجديدة بلطف محل القديمة — فلا تتوقف المتعة أبدًا."
-        }
+        { q: "كيف تعمل التجربة؟", a: "يرسم الأطفال على الورق، ثم تمسح المعلمة أو أحد الموظفين أو الأهل رمز QR على الشاشة وتصوّر الرسمة. خلال ثوانٍ تظهر كشخصية حية في العالم — وضغطة واحدة تحوّل رسومات الجميع إلى قصة مروية." },
+        { q: "ما الأجهزة المطلوبة؟", a: "حاسوب بمتصفح Chrome أو Edge موصول بتلفاز أو شاشة كبيرة أو جهاز عرض، واتصال بالإنترنت، وأي هاتف ذكي لتصوير الرسومات. والسمّاعات تجعل وقت القصة أجمل." },
+        { q: "هل يحتاج الأطفال إلى هواتف؟", a: "لا. يكفي هاتف واحد مع المعلمة أو أحد الموظفين. وفي أماكن اللعب يمكن للأهل مسح الرمز بأنفسهم." },
+        { q: "هل التجربة آمنة للأطفال؟", a: "نعم. تُصوَّر الرسمة فقط — وليس الطفل أبدًا. تنتقل الصورة إلى شاشتكم، وتُحفظ على حاسوبكم فقط، وتُحذف من خادم النقل فورًا. والاسم الأول اختياري." },
+        { q: "كيف يعمل وضع القصة؟", a: "عندما تكون المجموعة جاهزة اضغطوا «ابدأ القصة». تأخذ كل رسمة في العالم دورًا تلقائيًا، ويعرّف الراوي كل طفل باسمه، وتُعرض قصة متحركة مدتها 2–3 دقائق في عالمها الخاص." },
+        { q: "ما اللغات المدعومة؟", a: "العربية والإنجليزية — في الشاشات وصوت الراوي والترجمة النصية." },
+        { q: "كم طفلًا يمكنه المشاركة؟", a: "حتى 30 رسمة حية في العالم في الوقت نفسه، ويمكن أن تكون جميعها أبطال القصة نفسها. وعندما يمتلئ العالم تفسح أقدم رسمة المكان للأحدث." },
+        { q: "هل يمكنكم بناء عالم وقصة لنا؟", a: "نعم. مع خطة «عالمك وقصتك الخاصة» نصمم عالمًا وقصة حول مكانكم أو علامتكم أو منهجكم. ومع «فريقك الإبداعي» تحصلون على عوالم وقصص مخصصة جديدة كل شهر." },
+        { q: "هل يمكننا إلغاء الاشتراك؟", a: "نعم. يمكن إلغاء الاشتراك الشهري أو السنوي في أي وقت — فقط أخبرونا." }
       ]
     },
 
     contact: {
       eyebrow: "تواصل وعرض تجريبي",
-      title: "اطلبوا عرضًا تجريبيًا",
-      subtitle: "شاهدوا السحر مباشرة — أخبرونا عن مكانكم وسنجهز لكم عرضًا تجريبيًا يناسبه، عن بُعد أو في مقرّكم.",
-      panelTitle: "لننقل السحر إلى مكانكم",
-      panelText: "أخبرونا ببعض التفاصيل عن مكانكم، وسنجهز لكم عرضًا حيًا مصممًا خصيصًا له.",
+      title: "احجزوا عرضًا تجريبيًا أو اطلبوا عرض سعر",
+      subtitle: "أخبرونا عن حضانتكم أو مدرستكم أو مكان اللعب، وسنريكم السحر — عن بُعد أو في مقرّكم.",
+      panelTitle: "لنُحضر وقت القصة إلى أطفالكم",
+      panelText: "شاركونا بعض التفاصيل — عدد الأطفال، ومساحتكم، والخطة التي تهمّكم — وسنجهز لكم عرضًا حيًا.",
       emailLabel: "البريد الإلكتروني",
       whatsappLabel: "واتساب",
       phoneLabel: "الهاتف",
@@ -531,7 +530,7 @@ window.DW_STRINGS = {
 
     footer: {
       brandLine: "Doodle World — من Vortigate",
-      tagline: "نحوّل رسومات الأطفال إلى مغامرات حية — في المقاهي والمتاحف والفنادق وما وراءها.",
+      tagline: "رسومات أطفال تنبض بالحياة وتصبح أبطال قصصها — في الحضانات والمدارس وأماكن اللعب.",
       rights: "© {year} Vortigate. جميع الحقوق محفوظة."
     }
   }
