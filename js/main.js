@@ -9,10 +9,9 @@
 
   var STRINGS = window.DW_STRINGS || {};
   var FALLBACK = window.DW_CONTACT_FALLBACK || {
-    email: "hello@vortigate.example",
-    phone: "+962 7 0000 0000",
-    whatsapp: "962700000000",
-    website: "https://vortigate.example",
+    email: "doodleworld@vortigate.com",
+    phone: "+962 7 81313782",
+    whatsapp: "962781313782",
     address: { en: "Amman, Jordan", ar: "عمّان، الأردن" }
   };
   var STORAGE_KEY = 'dw-marketing-lang';

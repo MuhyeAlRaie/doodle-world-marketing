@@ -1,9 +1,8 @@
 {
   "_comment": "PLACEHOLDER CONTACT DETAILS — replace every value below with your real business details before publishing. 'whatsapp' must be digits only, including the country code, with no '+', spaces or dashes (it is used to build the https://wa.me/ link). 'address' is per-language; keep the 'en' and 'ar' keys. If this file cannot be loaded, the site falls back to the built-in details defined in js/data.js (DW_CONTACT_FALLBACK).",
-  "email": "hello@vortigate.example",
-  "phone": "+962 7 0000 0000",
-  "whatsapp": "962700000000",
-  "website": "https://vortigate.com",
+  "email": "doodleworld@vortigate.com",
+  "phone": "+962 7 81313782",
+  "whatsapp": "962781313782",
   "address": {
     "en": "Amman, Jordan",
     "ar": "عمّان، الأردن"
