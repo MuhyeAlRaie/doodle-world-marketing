@@ -6,7 +6,8 @@
   <title>Doodle World — Children's drawings star in their own stories</title>
   <meta name="description" content="Children's drawings come alive in magical 3D worlds and star in a narrated story — made for nurseries, schools and play venues.">
   <meta name="theme-color" content="#5B5FE9">
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Crect width='48' height='48' rx='12' fill='%235B5FE9'/%3E%3Ccircle cx='17' cy='18' r='3' fill='%23FFC93C'/%3E%3Ccircle cx='31' cy='18' r='3' fill='%23FFFDF7'/%3E%3Cpath d='M14 29c3.5-5 6.5-5 10 0s6.5 5 10 0' fill='none' stroke='%23FFFDF7' stroke-width='3.2' stroke-linecap='round'/%3E%3C/svg%3E">
+  <link rel="icon" href="assets/favicon.png" type="image/png">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
   <link rel="preload" href="assets/fonts/caveat-brush-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/fonts/baloo-2-latin-500-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="css/styles.css">
@@ -73,14 +74,9 @@
   <header class="site-header" id="site-header">
     <div class="container header-inner">
       <a class="brand" href="#hero">
-        <svg class="logo-mark" viewBox="0 0 48 48" aria-hidden="true" focusable="false">
-          <rect width="48" height="48" rx="14" fill="url(#dwGrad)"/>
-          <circle cx="17" cy="18" r="2.8" fill="#FFC93C"/>
-          <circle cx="31" cy="18" r="2.8" fill="#FFFDF7"/>
-          <path d="M14 28c3.5-5 6.5-5 10 0s6.5 5 10 0" fill="none" stroke="#FFFDF7" stroke-width="3.2" stroke-linecap="round"/>
-        </svg>
+        <img class="logo-wordmark" src="assets/logo-wordmark.webp" alt="Doodle World" width="2867" height="1328">
         <span class="brand-text">
-          <span class="brand-name" data-i18n="nav.brandTitle"></span>
+          <span class="brand-name sr-only" data-i18n="nav.brandTitle"></span>
           <span class="brand-by" data-i18n="nav.brandBy"></span>
         </span>
       </a>
@@ -421,20 +417,9 @@
           <h2 id="worlds-title" data-i18n="worlds.title"></h2>
           <p class="section-sub" data-i18n="worlds.subtitle"></p>
         </header>
-        <div class="worlds-grid">
-          <article class="world-card reveal">
-            <div class="world-media world-media--garden"><img src="assets/worlds/magical-garden.webp" alt="" loading="lazy" onerror="this.remove()"></div>
-            <div class="world-body"><h3 data-i18n="worlds.items.0.title"></h3><p data-i18n="worlds.items.0.text"></p></div>
-          </article>
-          <article class="world-card reveal">
-            <div class="world-media world-media--underwater"><img src="assets/worlds/underwater-adventure.webp" alt="" loading="lazy" onerror="this.remove()"></div>
-            <div class="world-body"><h3 data-i18n="worlds.items.1.title"></h3><p data-i18n="worlds.items.1.text"></p></div>
-          </article>
-          <article class="world-card reveal">
-            <div class="world-media world-media--space"><img src="assets/worlds/outer-space.webp" alt="" loading="lazy" onerror="this.remove()"></div>
-            <div class="world-body"><h3 data-i18n="worlds.items.2.title"></h3><p data-i18n="worlds.items.2.text"></p></div>
-          </article>
-        </div>
+        <div class="worlds-filters reveal" id="worlds-filters" role="group" data-i18n-attr="aria-label:worlds.filterLabel"></div>
+        <div class="worlds-grid" id="worlds-grid" aria-live="polite"></div>
+        <p class="worlds-extras reveal"><svg class="icon icon-sm" aria-hidden="true" focusable="false"><use href="#i-check"/></svg><span data-i18n="worlds.extras"></span></p>
       </div>
     </section>
 
@@ -555,12 +540,7 @@
     <svg class="footer-doodle" aria-hidden="true" focusable="false"><use href="#i-wave"/></svg>
     <div class="container footer-inner">
       <div class="footer-brand">
-        <svg class="logo-mark" viewBox="0 0 48 48" aria-hidden="true" focusable="false">
-          <rect width="48" height="48" rx="14" fill="url(#dwGrad)"/>
-          <circle cx="17" cy="18" r="2.8" fill="#FFC93C"/>
-          <circle cx="31" cy="18" r="2.8" fill="#FFFDF7"/>
-          <path d="M14 28c3.5-5 6.5-5 10 0s6.5 5 10 0" fill="none" stroke="#FFFDF7" stroke-width="3.2" stroke-linecap="round"/>
-        </svg>
+        <img class="logo-wordmark logo-wordmark-footer" src="assets/logo-wordmark.webp" alt="" width="2867" height="1328">
         <div>
           <p class="footer-name" data-i18n="footer.brandLine"></p>
           <p class="footer-tagline" data-i18n="footer.tagline"></p>
@@ -571,6 +551,7 @@
   </footer>
 
   <script src="js/data.js"></script>
+  <script src="js/worlds-data.js"></script>
   <script src="js/main.js"></script>
 </body>
 </html>

@@ -119,3 +119,20 @@ email / WhatsApp only.
 - [ ] Added `assets/hero.png`, the three world images and six gallery photos.
 - [ ] Opened the site in both languages and checked the Arabic text renders correctly.
 - [ ] Verified the `mailto:` and WhatsApp links open with your real details.
+
+## World categories (synced from the app)
+
+The **Worlds** section is built from `js/worlds-data.js`: category filters (Letters & Words, Numbers & Math,
+Nature & Animals, Fantasy & Adventure, Sports & Play, Holidays, Special Occasions + occasions such as
+Ramadan, Eid al-Adha, Christmas, Birthday) and one card per public world with its ages, categories and story.
+A category with no world yet shows **Soon** and a "custom world" call-to-action.
+
+`js/worlds-data.js` is **generated** from the app — don't edit it by hand. After adding or editing a world
+in `doodle-world-story/app/worlds/<id>/guide.json` (and listing it in `app/clients/demo/client.json`), run:
+
+```
+python tools/sync-worlds.py
+```
+
+It rewrites `js/worlds-data.js` and copies any missing world preview image to `assets/worlds/`.
+The section's own labels (All worlds, Soon, Ages…) are in `js/data.js` → `worlds`.

@@ -290,7 +290,7 @@ html[lang="ar"] .audience-card h3 { font-weight: 700; font-size: 1.45rem; line-h
 /* 12. Worlds ----------------------------------------------- */
 .worlds-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 34px; }
 .world-card { position: relative; background: var(--white); border: var(--border); padding: 14px 14px 20px; box-shadow: var(--shadow); transition: transform .2s ease; }
-.world-card:nth-child(1) { transform: rotate(-2deg); } .world-card:nth-child(3) { transform: rotate(2deg); }
+.world-card:nth-child(3n+1) { transform: rotate(-1.5deg); } .world-card:nth-child(3n) { transform: rotate(1.5deg); }
 .world-card:hover { transform: rotate(0) scale(1.02); }
 .world-card::before { content: ""; position: absolute; top: -14px; left: 50%; width: 90px; height: 28px; transform: translateX(-50%) rotate(2deg); background: rgba(255, 201, 60, .75); border: 2px solid rgba(43,43,58,.2); z-index: 2; }
 .world-media { position: relative; aspect-ratio: 16 / 10; overflow: hidden; border: 2px solid var(--ink); }
@@ -430,3 +430,45 @@ html[lang="ar"] .contact-panel h3 { font-weight: 700; font-size: 1.6rem; line-he
   .kid { width: 34px; height: 42px; } .kid-3 { width: 40px; height: 50px; }
   .plan-amount { font-size: 2.9rem; }
 }
+
+/* Doodle World wordmark logo */
+.logo-wordmark { height: 48px; width: auto; flex-shrink: 0; display: block; }
+.logo-wordmark-footer { height: 64px; background: var(--paper, #FFFDF7); border-radius: 14px; padding: 6px 10px; }
+.sr-only { position: absolute !important; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
+@media (max-width: 640px) { .logo-wordmark { height: 40px; } }
+
+/* Worlds: category filters + generated cards (js/worlds-data.js) */
+.worlds-filters { display: grid; gap: 12px; justify-items: center; margin: -22px 0 46px; }
+.cat-row { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; }
+.cat-row--sub { padding: 10px 14px; border: 2.5px dashed rgba(43,43,58,.35); border-radius: var(--sketch-2); }
+.cat-chip {
+  --chip: var(--violet); display: inline-flex; align-items: center; gap: 8px; cursor: pointer;
+  font-family: var(--font-hand); font-size: 1.12rem; line-height: 1.1; color: var(--ink);
+  padding: 8px 14px 6px; background: var(--white); border: var(--border); border-radius: var(--sketch-2);
+  box-shadow: var(--shadow-sm); transition: transform .15s ease, box-shadow .15s ease;
+}
+html[lang="ar"] .cat-chip { font-size: .95rem; padding: 8px 14px; }
+.cat-chip:hover { transform: translate(-1px, -2px) rotate(-1deg); }
+.cat-chip.is-active { background: var(--chip); color: #fff; }
+.cat-chip.is-soon:not(.is-active) { border-style: dashed; box-shadow: none; color: var(--muted); background: rgba(255,255,255,.6); }
+.cat-count { font-family: var(--font-body); font-size: .72rem; font-weight: 800; padding: 2px 8px; border-radius: 999px; background: rgba(43,43,58,.1); }
+.cat-chip.is-active .cat-count { background: rgba(255,255,255,.3); }
+.world-media { background: linear-gradient(135deg, #AEE0F8, #D9CCFF); }
+.world-age {
+  position: absolute; inset-block-end: 10px; inset-inline-start: 10px; z-index: 1;
+  font-weight: 800; font-size: .85rem; padding: 4px 10px; background: var(--sunny);
+  border: 2px solid var(--ink); border-radius: var(--sketch-2); box-shadow: 2px 2px 0 var(--ink); transform: rotate(-2deg);
+}
+.world-tags { display: flex; flex-wrap: wrap; gap: 6px; margin: 4px 0 10px; }
+.world-tag { --tag: var(--violet); font-size: .8rem; font-weight: 800; padding: 3px 10px; border: 2px solid var(--ink); border-radius: var(--sketch-2);
+  background: color-mix(in srgb, var(--tag) 22%, white); }
+.world-story { margin-top: 10px; font-weight: 800; color: var(--ink) !important; }
+.world-soon { grid-column: 1 / -1; display: grid; justify-items: center; gap: 10px; text-align: center; padding: 40px 24px;
+  background: var(--white) var(--paper-tex); border: 3px dashed var(--ink); border-radius: var(--sketch); }
+.world-soon-icon { font-size: 3rem; line-height: 1; }
+.world-soon h3 { font-family: var(--font-display); font-weight: 400; font-size: 2rem; line-height: 1.15; }
+html[lang="ar"] .world-soon h3 { font-weight: 700; font-size: 1.4rem; line-height: 1.5; }
+.world-soon p { max-width: 560px; color: var(--ink-soft); }
+.worlds-extras { display: flex; align-items: center; justify-content: center; gap: 8px; margin-top: 46px; font-family: var(--font-hand); font-size: 1.2rem; text-align: center; }
+html[lang="ar"] .worlds-extras { font-size: 1rem; font-weight: 700; }
+@media (max-width: 640px) { .worlds-filters { margin-top: -30px; } .cat-chip { font-size: 1rem; } }

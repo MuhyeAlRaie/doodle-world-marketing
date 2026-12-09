@@ -171,12 +171,17 @@ window.DW_STRINGS = {
     worlds: {
       eyebrow: "The Worlds",
       title: "Magical Worlds, Each With Its Own Story",
-      subtitle: "Ready-made worlds with growing story adventures — and we can build one just for you.",
-      items: [
-        { title: "Magical Garden", text: "Flowers, butterflies and friendly bugs. Story: The Lost Star — the friends must make the room laugh to send a fallen star home." },
-        { title: "Underwater Adventure", text: "Coral reefs and bubbles. Story: The Coral Treasure — a map in a bottle, a playful octopus-style trickster and a team that pushes the big rock." },
-        { title: "Outer Space", text: "Planets and rockets. Story: Trip to the Moon — the children count down the launch and plant a flag with all their names on it." }
-      ]
+      subtitle: "Ready-made worlds sorted by topic and age — each with its own story, a teacher guide and printable coloring pages. New worlds are added all the time.",
+      filterLabel: "World categories",
+      all: "All worlds",
+      allOccasions: "All",
+      soon: "Soon",
+      ages: "Ages {min}–{max}",
+      story: "Story: {story}",
+      soonTitle: "“{name}” worlds are coming soon",
+      soonText: "Want one now? We can build a world and story on this topic just for you.",
+      soonCta: "Ask for a custom world",
+      extras: "Every world includes a teacher guide with learning activities and printable coloring pages.",
     },
 
     pricing: {
@@ -424,12 +429,17 @@ window.DW_STRINGS = {
     worlds: {
       eyebrow: "العوالم",
       title: "عوالم ساحرة، لكل منها قصته",
-      subtitle: "عوالم جاهزة مع مغامرات قصصية تتزايد باستمرار — ويمكننا بناء عالم خاص بكم.",
-      items: [
-        { title: "الحديقة السحرية", text: "أزهار وفراشات وحشرات لطيفة. القصة: النجمة الضائعة — على الأصدقاء أن يُضحكوا الجميع لتعود نجمة سقطت إلى السماء." },
-        { title: "مغامرة تحت الماء", text: "شعاب مرجانية وفقاعات. القصة: كنز الشعاب — خريطة في زجاجة، ومشاكس ظريف، وفريق يدفع الصخرة الكبيرة." },
-        { title: "الفضاء الخارجي", text: "كواكب وصواريخ. القصة: رحلة إلى القمر — يعدّ الأطفال تنازليًا للانطلاق ويرفعون علمًا عليه أسماؤهم جميعًا." }
-      ]
+      subtitle: "عوالم جاهزة مصنّفة حسب الموضوع والعمر — لكل عالم قصته ودليل للمعلم وأوراق تلوين للطباعة. ونضيف عوالم جديدة باستمرار.",
+      filterLabel: "تصنيفات العوالم",
+      all: "كل العوالم",
+      allOccasions: "الكل",
+      soon: "قريباً",
+      ages: "من {min} إلى {max} سنوات",
+      story: "القصة: {story}",
+      soonTitle: "عوالم «{name}» قادمة قريباً",
+      soonText: "تريدونه الآن؟ نبني لكم عالماً وقصة خاصة بهذا الموضوع.",
+      soonCta: "اطلبوا عالماً خاصاً",
+      extras: "كل عالم يأتي مع دليل للمعلم وأنشطة تعليمية وأوراق تلوين جاهزة للطباعة.",
     },
 
     pricing: {

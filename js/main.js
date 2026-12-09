@@ -69,6 +69,7 @@
     if (metaDesc && desc) metaDesc.setAttribute('content', desc);
     renderLists();
     renderPricing();
+    renderWorlds();
     renderContact();
   }
 
@@ -314,6 +315,108 @@
     if (mailBtn && contact.email) mailBtn.setAttribute('href', 'mailto:' + contact.email);
     var waBtn = $('#contact-whatsapp');
     if (waBtn && whatsapp) waBtn.setAttribute('href', 'https://wa.me/' + whatsapp);
+  }
+
+  /* ---------- worlds: categories + cards (js/worlds-data.js) ---------- */
+
+  var worldFilter = { category: 'all', occasion: null };
+
+  function bi(obj) { return obj ? (obj[state.lang] || obj.en || obj.ar || '') : ''; }
+  function fill(str, params) {
+    return String(str || '').replace(/\{(\w+)\}/g, function (m, k) { return params[k] !== undefined ? params[k] : m; });
+  }
+  function make(tag, cls, text) {
+    var n = document.createElement(tag);
+    if (cls) n.className = cls;
+    if (text !== undefined && text !== null) n.textContent = text;
+    return n;
+  }
+
+  function renderWorlds() {
+    var bar = $('#worlds-filters');
+    var grid = $('#worlds-grid');
+    if (!bar || !grid) return;
+    var cats = window.DW_CATEGORIES || [];
+    var worlds = window.DW_WORLDS || [];
+    var catById = {};
+    cats.forEach(function (c) { catById[c.id] = c; });
+    var count = function (id) { return worlds.filter(function (w) { return w.categories.indexOf(id) !== -1; }).length; };
+    var countOcc = function (id) { return worlds.filter(function (w) { return (w.occasions || []).indexOf(id) !== -1; }).length; };
+
+    function chip(label, n, active, onClick, color) {
+      var b = make('button', 'cat-chip' + (active ? ' is-active' : '') + (n === 0 ? ' is-soon' : ''));
+      b.type = 'button';
+      b.setAttribute('aria-pressed', active ? 'true' : 'false');
+      if (color) b.style.setProperty('--chip', color);
+      b.appendChild(make('span', null, label));
+      b.appendChild(make('span', 'cat-count', n === 0 ? (t('worlds.soon') || 'Soon') : String(n)));
+      b.addEventListener('click', onClick);
+      return b;
+    }
+
+    bar.textContent = '';
+    var row = make('div', 'cat-row');
+    row.appendChild(chip('🌍 ' + (t('worlds.all') || 'All'), worlds.length, worldFilter.category === 'all', function () { worldFilter.category = 'all'; worldFilter.occasion = null; renderWorlds(); }));
+    cats.forEach(function (c) {
+      row.appendChild(chip((c.icon || '') + ' ' + bi(c.name), count(c.id), worldFilter.category === c.id, function () { worldFilter.category = c.id; worldFilter.occasion = null; renderWorlds(); }, c.color));
+    });
+    bar.appendChild(row);
+    var current = catById[worldFilter.category];
+    if (current && current.occasions && current.occasions.length) {
+      var sub = make('div', 'cat-row cat-row--sub');
+      sub.appendChild(chip(t('worlds.allOccasions') || 'All', count(current.id), !worldFilter.occasion, function () { worldFilter.occasion = null; renderWorlds(); }));
+      current.occasions.forEach(function (o) {
+        sub.appendChild(chip((o.icon || '') + ' ' + bi(o.name), countOcc(o.id), worldFilter.occasion === o.id, function () { worldFilter.occasion = o.id; renderWorlds(); }));
+      });
+      bar.appendChild(sub);
+    }
+
+    var shown = worlds.filter(function (w) {
+      if (worldFilter.category === 'all') return true;
+      if (w.categories.indexOf(worldFilter.category) === -1) return false;
+      return !worldFilter.occasion || (w.occasions || []).indexOf(worldFilter.occasion) !== -1;
+    });
+
+    grid.textContent = '';
+    if (!shown.length) {
+      var name = worldFilter.occasion && current ? bi((current.occasions.filter(function (o) { return o.id === worldFilter.occasion; })[0] || {}).name) : bi(current && current.name);
+      var soon = make('div', 'world-soon');
+      soon.appendChild(make('div', 'world-soon-icon', (current && current.icon) || '✨'));
+      soon.appendChild(make('h3', null, fill(t('worlds.soonTitle'), { name: name })));
+      soon.appendChild(make('p', null, (current ? bi(current.description) + ' ' : '') + (t('worlds.soonText') || '')));
+      var cta = make('a', 'btn btn-primary', t('worlds.soonCta') || 'Contact us');
+      cta.href = '#contact';
+      soon.appendChild(cta);
+      grid.appendChild(soon);
+      return;
+    }
+
+    shown.forEach(function (w) {
+      var card = make('article', 'world-card');
+      var media = make('div', 'world-media');
+      var img = document.createElement('img');
+      img.src = w.image; img.alt = ''; img.loading = 'lazy';
+      img.onerror = function () { this.remove(); };
+      media.appendChild(img);
+      var age = make('span', 'world-age', '👶 ' + fill(t('worlds.ages'), { min: w.ages.min, max: w.ages.max }));
+      media.appendChild(age);
+      card.appendChild(media);
+
+      var body = make('div', 'world-body');
+      body.appendChild(make('h3', null, bi(w.name)));
+      var tags = make('div', 'world-tags');
+      w.categories.forEach(function (id) {
+        var c = catById[id]; if (!c) return;
+        var tag = make('span', 'world-tag', (c.icon || '') + ' ' + bi(c.name));
+        tag.style.setProperty('--tag', c.color || '#6C5CE7');
+        tags.appendChild(tag);
+      });
+      body.appendChild(tags);
+      body.appendChild(make('p', null, bi(w.text)));
+      body.appendChild(make('p', 'world-story', '📖 ' + fill(t('worlds.story'), { story: bi(w.story) })));
+      card.appendChild(body);
+      grid.appendChild(card);
+    });
   }
 
   /* ---------- boot ---------- */
