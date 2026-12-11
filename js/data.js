@@ -14,17 +14,17 @@ window.DW_PRICING = {
   currencyNote: { en: "Prices in Jordanian dinars (JOD), excluding taxes.", ar: "الأسعار بالدينار الأردني ولا تشمل الضرائب." },
 
   // Plan 1 — Ready-made worlds & stories (subscription)
-  ready: { day: 35, month: 105, year: 1050 },
+  ready: { day: 15, month: 49, year: 490 },
 
   // Plan 2 — Your own world & story
   custom: {
-    setup: 1050,              // one-time: building the world + story, includes the first month
-    month: 140,               // then per month…
-    year: 1400                // …or per year
+    setup: 200,               // one-time: building the world + story, includes the first month
+    month: 15,                // then per month…
+    year: 150                 // …or per year
   },
 
   // Plan 3 — Your creative team (starting price per month)
-  team: { from: 1750, worlds: 2, stories: 4 }
+  team: { from: 500, worlds: 3, stories: 3 }
 };
 
 window.DW_STRINGS = {

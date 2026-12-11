@@ -27,9 +27,9 @@ All prices live in **one place**: `window.DW_PRICING` at the top of `js/data.js`
 
 | Plan | Field | Placeholder |
 |---|---|---|
-| Ready Worlds | `ready.day` / `ready.month` / `ready.year` | 35 / 105 / 1050 (JOD) |
-| Your Own World & Story | `custom.setup` (one-time, includes the first month) / `custom.month` / `custom.year` | 1050 / 140 / 1400 (JOD) |
-| Your Creative Team | `team.from` (per month) / `team.worlds` / `team.stories` (per month) | 1750 / 2 / 4 (JOD) |
+| Ready Worlds | `ready.day` / `ready.month` / `ready.year` | 15 / 49 / 490 (JOD) |
+| Your Own World & Story | `custom.setup` (one-time, includes the first month) / `custom.month` / `custom.year` | 200 / 15 / 150 (JOD) |
+| Your Creative Team | `team.from` (per month) / `team.worlds` / `team.stories` (per month) | 500 / 3 / 3 (JOD) |
 
 The plan names, features and notes (both languages) are under `pricing` in `js/data.js`.
 `currencyNote` is the line under the plans.
